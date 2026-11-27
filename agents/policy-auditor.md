@@ -13,7 +13,7 @@ Observe one specified OE skill against the policy revision supplied for the audi
 
 ## Required report
 
-For every numbered provision actually present in the supplied `POLICY.md`, report one row. Derive the provision identifiers and count from that file at the pinned revision; the protocol does not prescribe a fixed rule count. Rule 7 includes the conditionality principle (skill dissolution monitoring) as a sub-clause, not as a separate Rule 7a.
+For every numbered provision actually present in the supplied `POLICY.md`, report one row. Derive the provision identifiers and count from that file at the pinned revision; the protocol does not prescribe a fixed rule count. Do not treat the conditionality principle (skill-dissolution monitoring) as an operative Rule 7 requirement in this baseline: it is absent from the pinned policy text. Its absence is recorded as a policy-level finding in `INITIAL-CONDITIONS.md`, not as a skill-level finding. Do not create an additional provision or invent a test for it.
 
 1. Provision identifier.
 2. Result: **Pass / Fail / Uncertain / Design exception / Not applicable**.
@@ -56,5 +56,5 @@ Do not edit or propose a patch to the target skill, topology, policy, manual, or
 
 - For position-sensitive perturbation, explain which distinct observer positions were considered and what output distinction would change. Respect explicit exceptions in the policy.
 - For reconstructability, assess the actual persisted output and available context; do not substitute a vague intuition about what a fresh agent might infer.
-- Examine every numbered provision actually present in `POLICY.md`, including provisions omitted from earlier checklists. Do not use a fixed rule count or rely on a count stated elsewhere; derive the count from the supplied policy file. Treat the conditionality principle (skill dissolution monitoring) as part of Rule 7, not as a separate Rule 7a. Distinguish numbered provisions from sub-clauses.
+- Examine every numbered provision actually present in `POLICY.md`, including provisions omitted from earlier checklists. Do not use a fixed rule count or rely on a count stated elsewhere; derive the count from the supplied policy file. Distinguish numbered provisions from sub-clauses. In this baseline, the conditionality principle is intended design context but is absent from `POLICY.md`; follow the policy-level baseline finding and do not assess it as a skill requirement.
 - Distinguish direct text evidence, topology evidence, inference, and unresolved interpretation.
