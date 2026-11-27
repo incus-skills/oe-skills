@@ -61,3 +61,11 @@ No convergence before the projection is invariant under perturbation of the obse
 ## 12. Relationship to Other Policy Layers
 
 This policy may exceed the minimum standard set by general policies. It may not relax it.
+
+## 13. Internal Development of the Language
+
+The developing pattern language is maintained through this collection's own observation, use, and revision. External terminology, taxonomies, methods, or frameworks may be examined, but they do not become governing structure or authoritative vocabulary by default.
+
+When an external term or structure is adopted, its provenance, the reason for adoption, and the effect on existing distinctions must remain explicit. Similarity of wording is not evidence of equivalence. Do not silently map this collection's developing concepts onto an external framework, or reshape its concepts merely to fit imported terminology.
+
+This rule does not prohibit comparison, influence, or deliberate borrowing. It preserves the ability to distinguish internal development from external influence and to leave a concept unnamed while its form is still emerging.

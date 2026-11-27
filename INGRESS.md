@@ -2,19 +2,41 @@
 
 ## Status
 
-This collection contains two distinct layers:
+This repository preserves two internally connected layers in relation
+to an operational ecology from which they arise:
 
-1. **The pattern language (LPL)**: the notation system (topology,
-   policy, artifact classification, routing grammar) that governs
-   how compressions are composed, validated, and re-entered.
-   Terrain-agnostic.
+1. **The developing pattern language**: the evolving grammar through
+   which recurrent movements can be expressed, related, composed,
+   examined, and re-entered. Its current expressions include the
+   topology, policy, artifact distinctions, and routing conventions.
+   It is intended to be terrain-agnostic, but that transfer has not
+   yet been demonstrated.
 
-2. **The instruments**: 28 stabilized compressions of recurrent
+2. **The instruments**: 28 provisional compressions of recurrent
    movements observed in the operational ecology of agent sessions
-   on codebase terrains. Terrain-specific.
+   on codebase terrains. They are terrain-specific and may be rebound
+   or newly developed for other terrains.
 
-The language is the grammar. The instruments are the sentences.
-A new terrain produces new sentences under the same grammar.
+The operational ecology is not a third component contained in this
+repository. It is the field of actual activity from which movements
+are observed. The repository preserves developing expressions of
+those observations.
+
+The grammar/sentences comparison is a useful distinction, not a
+claim that either layer is complete or fixed: the language makes
+compositions intelligible; instruments give particular expressions
+to recurrent movements. New terrains may call for new instruments
+without requiring a new language. Whether the current language
+supports that transfer remains an open question.
+
+**Terminology is internally developing.** Terms used here are working
+distinctions whose meanings are established and revised through this
+collection's own inquiry and use. A term, taxonomy, or framework from
+an external body of work does not become authoritative merely because
+it resembles something here or offers a convenient name. External
+language may be considered, compared, or adapted, but its provenance
+and the reason for adopting it must remain visible. Do not silently
+import an external conceptual structure into this collection.
 
 - Collection established: 2026-11
 - Current position: Self-referential application (converging the
@@ -28,17 +50,22 @@ A new terrain produces new sentences under the same grammar.
 
 ## The Layering
 
-| Layer | What it is | Language-dependent? |
+| Layer | What it is | Relation to terrain |
 |---|---|---|
-| **EOP** (Ecology Oriented Programming) | Methodology. Meta-position. The discipline of operating within an observable ecology. | No. Language-agnostic. |
-| **LPL** (Locus Pattern Language) | The pattern language within EOP. The grammar: topology structure, policy, artifact classification, routing. | No. Terrain-agnostic. |
-| **Terrain** | What the EOP operates *on*. Has its own implementation language, its own ecology, its own observer positions. | Yes. |
-| **Instruments** | The 28 skills. Re-bound per terrain via `bind-terrain`. | Partially. Grammar same, vocabulary terrain-specific. |
+| **EOP** (Ecology Oriented Programming) | Methodology and meta-position: operating within an observable ecology. | Language-agnostic context |
+| **Developing pattern language** | The internally developing grammar: topology, policy, artifact distinctions, and routing conventions. | Intended to be terrain-agnostic; transfer remains to be tested |
+| **Terrain** | What EOP operates on. It has its own implementation language, ecology, and observer positions. | Particular to each application |
+| **Instruments** | The provisional skill compressions, rebound or developed for a terrain via `bind-terrain`. | Terrain-specific expressions |
 
 The "programming" in Ecology Oriented Programming is not a
-reference to a PL. It is the *act* — the operation of navigating,
-perturbing, and re-entering within an ecology. The ecology is
-observable in the target terrain.
+reference to a programming language. It is the *act* — the operation
+of navigating, perturbing, and re-entering within an ecology. The
+ecology is observable in the target terrain.
+
+The name and boundaries of the developing pattern language are not
+being fixed here by importing an established external model. The
+description above records the current distinction; its own vocabulary
+and formal expression remain open to development.
 
 ---
 
@@ -52,7 +79,7 @@ observable in the target terrain.
 | **The Tree × Calendar** | Which structural re-entry becomes possible under which temporal condition? | Conditioned structural re-entry |
 
 **Note:** "The Tree" (capitalized, with article) refers to the
-discipline. Lowercase "tree," "node," "edge" refer to graph
+discipline. Lowercase "tree," "node," and "edge" refer to graph
 theory structures in the diagram syntax.
 
 ### Negative Constraints
@@ -77,7 +104,7 @@ solved. `tension` manages the local resolution at each node.
 ## The Five-Component Orthogonality
 
 | Component | Role | Surface |
-|-----------|------|---------|
+|---|---|---|
 | **OE (Operational Ecology)** | The shared field | The relational terrain where forces, gradients, affordances, back-actions, and observer populations exist |
 | **MFHIS** | Observational discipline | Preserves reconstructability |
 | **The Tree** | Structural navigation discipline | Compresses stable relations into traversable structure |
@@ -94,25 +121,26 @@ separable but coupled through the shared field.
 ## What Has Been Established
 
 | Element | Status |
-|---------|--------|
+|---|---|
 | 28 skills written | Converged (structure stable, content fluid) |
 | SKILLS-TOPOLOGY.md | Converged (edges, gates, cycles, gradient) |
-| POLICY.md (14 rules) | Converged (normative, testable) |
+| POLICY.md (13 numbered rules) | Converged (normative, testable) |
 | Corollary table (vs. Pocock) | Converged (the inversion is structural) |
 | Diagram policy (from skills-development) | Converged (adopted) |
 | Session layer (gait, snapshot, widen) | Converged (structure, not yet exercised) |
-| Workflow diagrams (5 task types) | Converged (paths through topology) |
-| EOP/LPL/terrain/instruments layering | Converged (stabilized in session) |
+| Workflow diagrams | Converged (paths through topology) |
+| EOP/terrain/instruments layering | Converged (stabilized in session) |
 | Five-component orthogonality | Converged (stabilized in session) |
 | Productive tension as structural element | Converged (stabilized in session) |
 | Negative constraints for disciplines | Converged (stabilized in session) |
+| Distinction between developing language and instruments | Explicit; transfer and further development remain open |
 
 ---
 
 ## What Remains Open
 
 | Open Question | Status |
-|---------------|--------|
+|---|---|
 | The Rosetta stone (index of the collection's own vocabulary) | Pending `index` observation |
 | ε calibration | Pending `calibrate` history |
 | External application (generalization test) | Pending self-referential convergence |
@@ -120,7 +148,8 @@ separable but coupled through the shared field.
 | Whether the compression into SKILL.md preserves reconstructability | Not yet tested |
 | The policy compliance evidence for each skill | Pending first application |
 | The Calendar dimension in SKILLS-TOPOLOGY.md | Pending (temporal availability annotations) |
-| The LPL grammar's terrain-agnostic core vs. terrain-specific vocabulary | Pending `bind-terrain` application |
+| Whether the developing language transfers across terrains without importing terrain-specific assumptions | Pending `bind-terrain` application |
+| Which terms and distinctions in the language have stabilized through use, and which remain provisional | Ongoing internal development |
 
 These are not prerequisites for action. They are recorded so that
 future sessions can recognize what has not yet been established.
@@ -129,17 +158,23 @@ future sessions can recognize what has not yet been established.
 
 ## The Three Levels This Collection Preserves
 
-| Level | What it is | Where it lives |
-|-------|-----------|---------------|
-| **Operational ecology** | The actual sessions: agents applying skills, producing differences, updating diagrams | Git history, session logs (external) |
-| **Recurrent operational movements** | The patterns that emerge: the cycles, the gradient shifts, the convergence events | SKILLS-TOPOLOGY.md (the cycles table), diagram git history |
-| **Methodological descriptions (instruments)** | The SKILL.md files as provisional compressions of the movements | `skills/*/SKILL.md` |
+| Level | What it is | Where it is evidenced or represented |
+|---|---|---|
+| **Operational ecology** | Actual sessions: agents applying instruments, producing differences, and changing the terrain | Git history, session logs, and other operational records (external) |
+| **Recurrent operational movements** | Movements discerned through observation across sessions | The observations and their provenance; the topology represents selected relations and paths, not the movements themselves |
+| **Methodological descriptions (instruments)** | The SKILL.md files as provisional compressions of recurrent movements | `skills/*/SKILL.md` |
 
 The three levels are not a hierarchy. They are epistemic
-dependencies. A SKILL.md (level 3) is a compression of a
-recurrent movement (level 2) that was observed in an operational
-session (level 1). The compression is provisional. It is revised
-by `extend-skills` when the observation contradicts it.
+dependencies. An instrument (level 3) is a compression of a
+recurrent movement (level 2) observed in operational activity
+(level 1). The compression is provisional. It is revised by
+`extend-skills` when observation contradicts it.
+
+The developing pattern language is distinct from these three levels:
+it provides the evolving grammar through which observations and
+instruments can be related. The topology is one expression of that
+grammar; it is not a substitute for the operational ecology or the
+movements observed there.
 
 ---
 
@@ -148,14 +183,14 @@ by `extend-skills` when the observation contradicts it.
 The observer selects the ingress that matches their position.
 
 | Ingress | Function | Where to Start |
-|---------|----------|---------------|
-| **Operational** | "I need to do X." Which skill? | SKILLS-TOPOLOGY.md → the gradient → the routing table |
+|---|---|---|
+| **Operational** | "I need to do X." Which instrument? | SKILLS-TOPOLOGY.md → the gradient → the routing table |
 | **Structural** | "How does this work?" What's the shape? | This INGRESS.md → SKILLS-TOPOLOGY.md → POLICY.md |
-| **Normative** | "What are the rules?" What's prohibited? | POLICY.md (rules 1–14) |
+| **Normative** | "What are the rules?" What's prohibited? | POLICY.md (rules 1–13) |
 | **Comparative** | "How is this different from Pocock?" | The corollary table (provisional, pending `index`) |
 | **Continuation** | "I'm resuming." Where was I? | The last diagram commit (git log) → the gradient → `entrain-existing` |
 | **Investigative** | "What's not yet established?" | The "What Remains Open" table above |
-| **Disciplinary** | "What are the disciplines?" What governs the instruments? | The "Disciplines" section above + POLICY.md rules 12–14 |
+| **Disciplinary** | "What are the disciplines?" What governs the instruments? | The "Disciplines" section above + POLICY.md rules 12–13 |
 
 The observer is not led. They are given access.
 
@@ -163,27 +198,29 @@ The observer is not led. They are given access.
 
 ## Entry Prompt for the Next Session
 
-1. This collection contains two layers: the LPL (grammar,
-   terrain-agnostic) and the instruments (vocabulary,
-   terrain-specific).
-2. The self-referential application is in progress.
-3. The Rosetta stone is pending. The vocabulary is provisional
+1. This repository preserves a developing pattern language and
+   terrain-specific instruments; the operational ecology is where
+   recurrent movements are observed.
+2. The language is internally developing. Do not treat external
+   terminology or frameworks as authoritative imports.
+3. The self-referential application is in progress.
+4. The Rosetta stone is pending. The vocabulary is provisional
    until `index` is applied.
-4. ε is uncalibrated.
-5. The external application has not occurred.
-6. Your position is inside the emerging ecology, not outside it.
-7. The sufficiency constraint applies.
-8. You are free to enter from any ingress.
-9. "The Tree" (capitalized, with article) is the discipline.
-   Lowercase "tree" is a graph theory structure.
-10. EOP is the context. You do not "enter" it. You re-bind
+5. ε is uncalibrated.
+6. The external application has not occurred.
+7. Your position is inside the emerging ecology, not outside it.
+8. The sufficiency constraint applies.
+9. You are free to enter from any ingress.
+10. "The Tree" (capitalized, with article) is the discipline.
+    Lowercase "tree" is a graph theory structure.
+11. EOP is the context. You do not "enter" it. You re-bind
     instruments to a terrain via `bind-terrain`.
 
 ---
 
 ## What This Collection Is Not
 
-- Not a methodology (the EOP is the methodology; this is the LPL + instruments)
+- Not a methodology (EOP is the methodology; this repository preserves the developing language and instruments)
 - Not a pipeline (the operations are concurrent)
 - Not a tutorial (it doesn't teach; it tests)
 - Not a documentation site (the website is a projection, not the source)
@@ -191,14 +228,16 @@ The observer is not led. They are given access.
 - Not final (every SKILL.md is a provisional compression)
 - Not a catalog (patterns are conditional on participation above threshold)
 - Not a set of fixed instruments (they are compressions that transform with the movement)
+- Not an imported pattern-language framework or a fixed external vocabulary
 
 ---
 
 ## Relationship to operational-method-ecology
 
-This collection is the LPL + instruments. The
-`operational-method-ecology` repository is the investigation into
-the method. This collection preserves the grammar and the
-vocabulary. That repository preserves the conditions under which
-the understanding of the grammar and vocabulary develops. They
-are complementary. Neither subsumes the other.
+This collection preserves the developing pattern language and its
+instruments. The `operational-method-ecology` repository is the
+investigation into the method. This collection preserves current
+expressions of the grammar and vocabulary. That repository preserves
+the conditions under which understanding of the grammar and
+vocabulary develops. They are complementary. Neither subsumes the
+other.
