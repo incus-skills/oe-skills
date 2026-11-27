@@ -55,4 +55,4 @@ This is not a structural-instability finding. No topology edge, cycle, gate, or 
 
 ## Observation-only boundary
 
-No files were changed as part of this audit. No revision is proposed or performed. The findings are preserved for orchestrator review; any revision requires a separate decision and dispatch.
+No target skill, policy, or topology files were changed as part of this audit. This report is the sole audit artifact. No revision is proposed or performed. The findings are preserved for orchestrator review; any revision requires a separate decision and dispatch.
