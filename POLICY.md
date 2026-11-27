@@ -1,0 +1,63 @@
+# OE-SKILLS POLICY
+
+## Authority
+
+This policy defines normative requirements for the OE skill collection and its topology. If it conflicts with `skills-development/SKILL_DEVELOPMENT.md`, the conflict must be surfaced. If it conflicts with an individual `SKILL.md`, this policy has authority.
+
+## 1. The Concurrent Operations Principle
+
+The three operations — entrainment, traversal, reconstruction — are concurrent at every scale. No skill may encode them as a sequential pipeline.
+
+## 2. The Artifact Classification
+
+Every output must be classified: Code, Diagram, Comment, Skill, or Difference. No unclassified artifacts.
+
+## 3. The Perturbation Requirement
+
+Every skill is a perturbation instrument, not a procedure. Output must change if input position changes. Exception: `anchor` and `calibrate`.
+
+## 4. The Reconstructability Requirement
+
+Every persisted output must be re-derivable by a new agent with no conversation context.
+
+## 5. The Convergence Evidence Requirement
+
+No `convergence` mark without evidence: perturbation applied, what held, when, by whom.
+
+## 6. The Cascade Detection Requirement
+
+Drift cycle (traverse → reconstruct → shift → traverse, 3+ times without progress) must be detected and escalated.
+
+## 7. The Self-Modification Governance
+
+`extend-skills` is the only skill that may modify `SKILLS-TOPOLOGY.md`.
+
+## 8. The Diagram Primacy Rule
+
+The diagram is the primary documentation artifact. No separate documentation layer.
+
+## 9. The Scale Boundary Rule
+
+Session-scale skills (`gait`, `snapshot`, `widen`) must not produce task-level artifacts. Task-level skills must not produce session-level decisions.
+
+## 10. The WFC Heuristic Compliance
+
+No convergence before the projection is invariant under perturbation of the observer position.
+
+## 11. Prohibited
+
+- Sequential encoding of concurrent operations
+- Unclassified artifacts
+- Procedures disguised as perturbations
+- Non-reconstructable persisted outputs
+- Convergence without evidence
+- Undetected drift cycles
+- Topology modification by non-`extend-skills` skills
+- Documentation files that duplicate diagram content
+- Scale boundary violations
+- Convergence without perturbation
+- Phantom nodes, phantom gates, flat diagrams, single-observer diagrams
+
+## 12. Relationship to Other Policy Layers
+
+This policy may exceed the minimum standard set by general policies. It may not relax it.
