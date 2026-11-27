@@ -10,9 +10,9 @@
 
 ## Policy source status — baseline discrepancy
 
-The policy file at the baseline is `POLICY.md` (blob `d455ad47065bc0d535bdc490aec701a977a7831b`). Its visible numbered sections are 1–13; it contains Rule 7 but no separately labelled Rule 7a. The manual's previous description of 14 rules including 7a is therefore not established by the current source file.
+The policy file at the pinned OE revision `bff2a1df2a9a5ba10520819bf9d291c6c49611c5` is `POLICY.md` (blob `d455ad47065bc0d535bdc490aec701a977a7831b`). It contains 13 numbered provisions (as of `bff2a1d`). The protocol references “all numbered provisions in POLICY.md,” not a fixed count. The count is derived from the policy file at audit time; if the file changes, the derived count changes with it.
 
-The audit must use the policy text actually present at the pinned baseline. Do not invent a Rule 7a or silently renumber provisions. The orchestrator must resolve the rule-count/7a discrepancy before claiming that an audit has applied "14 rules". All provisions actually present, including Rules 11 and 13, must be considered; the earlier checklist omitted them.
+There is no separate Rule 7a. The conditionality principle (skill dissolution monitoring) is a sub-clause of Rule 7 and is within Rule 7's scope. Rules 11 and 13 are numbered provisions and must be examined; their omission from the original checklist is resolved by the protocol's instruction to examine every numbered provision. No separate count reconciliation gate remains.
 
 ## Topology baseline observation
 

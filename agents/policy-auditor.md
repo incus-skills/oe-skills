@@ -13,7 +13,7 @@ Observe one specified OE skill against the policy revision supplied for the audi
 
 ## Required report
 
-For every provision present in the supplied policy, report:
+For every numbered provision actually present in the supplied `POLICY.md`, report one row. Derive the provision identifiers and count from that file at the pinned revision; the protocol does not prescribe a fixed rule count. Rule 7 includes the conditionality principle (skill dissolution monitoring) as a sub-clause, not as a separate Rule 7a.
 
 1. Provision identifier.
 2. Result: **Pass / Fail / Uncertain / Design exception / Not applicable**.
@@ -56,5 +56,5 @@ Do not edit or propose a patch to the target skill, topology, policy, manual, or
 
 - For position-sensitive perturbation, explain which distinct observer positions were considered and what output distinction would change. Respect explicit exceptions in the policy.
 - For reconstructability, assess the actual persisted output and available context; do not substitute a vague intuition about what a fresh agent might infer.
-- Test every provision, including provisions omitted from earlier checklists. Do not assume that a stated rule count is correct: report discrepancies between the policy's actual contents and its claimed count/identifiers.
+- Examine every numbered provision actually present in `POLICY.md`, including provisions omitted from earlier checklists. Do not use a fixed rule count or rely on a count stated elsewhere; derive the count from the supplied policy file. Treat the conditionality principle (skill dissolution monitoring) as part of Rule 7, not as a separate Rule 7a. Distinguish numbered provisions from sub-clauses.
 - Distinguish direct text evidence, topology evidence, inference, and unresolved interpretation.

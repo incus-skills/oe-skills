@@ -48,13 +48,13 @@ For each skill:
 4. **Record:** preserve exact evidence, reasoning, policy notes, and unresolved questions. The auditor does not edit the skill or topology.
 5. **Revise separately:** if a later decision authorizes revision, dispatch the Skill Reviser as a separate perturbation. Re-audit the revised artifact in a separate operation.
 
-The policy tests include, where applicable: concurrency (Rule 1); output classification (Rule 2); position-sensitive perturbation (Rule 3, with policy exceptions); reconstructability (Rule 4); convergence evidence (Rule 5); drift detection (Rule 6); topology modification authority (Rule 7 and any separately established 7a); documentation/diagram primacy (Rule 8); scale boundaries (Rule 9); perturbation before convergence (Rule 10); prohibitions (Rule 11); relationship to other policy layers (Rule 12); internal language development (Rule 13); and any further provision in the authoritative policy revision. Do not silently omit a policy provision because the original checklist did not mention it.
+The auditor examines every numbered provision actually present in `POLICY.md` at the pinned commit. Apply all numbered provisions in `POLICY.md`; do not maintain a separate enumeration in this protocol. The auditor derives the provision identifiers and count from the policy file it reads. Rule 7 includes the conditionality principle (skill dissolution monitoring) as a sub-clause; it is not a separate Rule 7a provision. If that principle is later promoted to an independently testable provision, it receives its own number in `POLICY.md`.
 
 ### Four-state classification
 
 | State | Definition | Evidence and action |
 |---|---|---|
-| **Converged** | Sufficient evidence of compliance with all applicable provisions | Each applicable provision has a pass result and specific evidence. Record convergence evidence. |
+| **Converged** | Sufficient evidence of compliance with all applicable provisions | Each applicable provision has a pass result and specific evidence. Record convergence evidence. All numbered provisions have been examined; inapplicable or vacuously satisfied provisions are identified separately. |
 | **Fluid** | A demonstrated policy violation **or** unresolved structural instability | State which basis applies and provide the corresponding evidence below. Revision is a separate dispatch. |
 | **Uncertain** | Insufficient evidence to determine compliance | Name the provision and the specific reason it cannot be assessed. No revision; preserve the evidence gap. |
 | **Design exception** | Intentional departure with explicit rationale, or a tension between provisions resolved by prioritising one | Cite the rationale in the skill or identify the conflicting provisions and explain the prioritisation. No automatic revision; flag policy implications to the orchestrator. |
@@ -138,7 +138,7 @@ Drift detection: if the same skill is dispatched to the same auditor profile thr
 
 **Reads:** target `SKILL.md`, complete `POLICY.md`, and relevant `SKILLS-TOPOLOGY.md` context.
 
-**Produces:** a report covering every policy provision, with Pass / Fail / Uncertain / Design exception / Not applicable, evidence, overall four-state classification, and optional policy notes. It may identify a minimal revision as information, but must not perform it.
+**Produces:** a report covering every numbered provision in `POLICY.md` (one row per provision), with Pass / Fail / Uncertain / Design exception / Not applicable, evidence, overall four-state classification, and optional policy notes. It may identify a minimal revision as information, but must not perform it.
 
 **Does not:** edit any repository file, make design decisions, modify policy, or update topology.
 
