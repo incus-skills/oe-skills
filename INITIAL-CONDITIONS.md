@@ -50,3 +50,10 @@ Not merely: "Are the skills compliant with the policy?"
 It asks: "What does applying the collection to itself reveal about the relationship between the instruments, their governing constraints, and the terrain they collectively describe?"
 
 The experiment preserves discoveries about policy inadequacy, productive tension, inconsistent terrain descriptions, and vocabulary that may be performing rather than participating.
+
+
+## Policy-level finding — conditionality principle absent
+
+The conditionality principle (skill-dissolution monitoring) was intended to be within the scope of Rule 7, but it is absent from the pinned `POLICY.md` text (blob `d455ad47065bc0d535bdc490aec701a977a7831b`). This is a property of the policy baseline, not a finding against `traverse` or any individual skill. The Rule 7 uncertainty recorded in the first audit is therefore an expected consequence of the policy source being thinner than the intended design; it is not an auditor error. Subsequent auditors must not report the absence as a new skill-level defect or invent a compliance test for text that is not present in the policy. Preserve the distinction between the intended principle and the actual pinned policy until a separate policy-level revision is authorised.
+
+This finding does not add a numbered provision and does not change the 13-provision audit basis. It is recorded as a baseline policy gap for review after pass 2.
