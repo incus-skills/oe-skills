@@ -22,15 +22,15 @@
 | 8. Diagram Primacy Rule | **Pass** | The skill's central persisted output is the constraint graph in `constraint.mmd`; it does not introduce a separate documentation layer. |
 | 9. Scale Boundary Rule | **Pass** | The skill operates on task-region constraints, gates, and traversal direction. It does not make session-scale decisions or produce session-scale artifacts. |
 | 10. WFC Heuristic Compliance | **Uncertain** | The skill uses a WFC heuristic and identifies the tightest constraint, but does not state that convergence is withheld until projection is invariant under perturbation of observer position. “Closest to convergence” is not equivalent to satisfying the policy's explicit invariance condition. |
-| 11. Prohibited | **Fail** | Rule 3 says every skill is a perturbation instrument, not a procedure. The target's overview defines a directional-output operation, while its procedure is a fixed six-step sequence: enumerate, rank, identify, order, flag, update. The target does not identify a position-sensitive perturbation or explain how the sequence itself functions as one. This is direct evidence of the procedure/perturbation tension named by the policy's prohibition on “procedures disguised as perturbations.” |
+| 11. Prohibited | **Uncertain** | The target contains a six-step section explicitly titled “Procedure,” and Rule 3 distinguishes perturbation instruments from procedures. However, Rule 11 prohibits procedures disguised as perturbations; the target does not explicitly claim that its ordered method is itself a perturbation. The text raises a substantial tension but does not establish the “disguised as” element. |
 | 12. Relationship to Other Policy Layers | **Pass** | No text relaxes or claims to supersede another policy layer. |
 | 13. Internal Development of the Language | **Pass** | The skill uses the collection's vocabulary (constraint, entropy, gate, gradient, traversal) and does not import an external framework as governing structure. The WFC reference is explicitly a heuristic analogy, not a replacement vocabulary. |
 
 ## Classification
 
-**Fluid — demonstrated policy violation.**
+**Uncertain.**
 
-Primary evidence basis: **Policy violation, Rule 11**. The skill's fixed six-step procedure is not accompanied by an explicit perturbation mechanism or position-sensitive output account, despite the policy's requirement that every skill be a perturbation instrument rather than a procedure.
+The audit identifies a tension between the skill's explicitly ordered six-step procedure and the policy's requirement that every skill be a perturbation instrument. However, the available text does not establish that the procedure is being disguised as a perturbation, as Rule 11 specifically prohibits. Nor does the absence of an explicit position-perturbation test establish that the skill's output cannot change with input position. The evidence is insufficient to classify this as a demonstrated violation.
 
 ## Counts
 
