@@ -20,7 +20,7 @@ Every skill is a perturbation instrument, not a procedure. Output must change if
 
 Every persisted output must be re-derivable by a new agent with no conversation context.
 
-## 5. The Convergence Evidence Requirement
+## 5. Convergence evidence
 
 A convergence mark requires: perturbation applied, what held, when, by whom.
 
