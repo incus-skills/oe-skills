@@ -12,7 +12,7 @@
 
 The policy file at the pinned OE revision `bff2a1df2a9a5ba10520819bf9d291c6c49611c5` is `POLICY.md` (blob `d455ad47065bc0d535bdc490aec701a977a7831b`). It contains 13 numbered provisions (as of `bff2a1d`). The protocol references “all numbered provisions in POLICY.md,” not a fixed count. The count is derived from the policy file at audit time; if the file changes, the derived count changes with it.
 
-There is no separate Rule 7a. The conditionality principle (skill dissolution monitoring) is a sub-clause of Rule 7 and is within Rule 7's scope. Rules 11 and 13 are numbered provisions and must be examined; their omission from the original checklist is resolved by the protocol's instruction to examine every numbered provision. No separate count reconciliation gate remains.
+There is no separate Rule 7a. The conditionality principle is absent from the policy. It is a separate policy-level finding, not an operative sub-clause of Rule 7. Rules 11 and 13 are numbered provisions and must be examined; their omission from the original checklist is resolved by the protocol's instruction to examine every numbered provision. No separate count reconciliation gate remains.
 
 ## Topology baseline observation
 
@@ -31,9 +31,11 @@ A structural instability that also demonstrably violates a policy provision is c
 
 Provisional traversal hypothesis, not verified dependency ordering. Compare two dimensions separately:
 - Applicable policy-rule count: non-trivial provisions actually tested, available only after audit.
-- Adjacency count: incoming plus outgoing edges in baseline `SKILLS-TOPOLOGY.md`, available from the baseline.
+- Adjacency count: incoming plus outgoing edges in the baseline `SKILLS-TOPOLOGY.md`, available from the baseline.
 
 As subsequent reports arrive, compare each newly audited skill with pass 1 skills. Both dimensions higher falsifies the ordering; only one higher challenges it. Record comparisons when evidence becomes available. Infer no counts for unaudited skills. On falsification, record the result, reorder remaining passes, and commit a snapshot.
+
+The Rule 5 topology revision adds two directed edge instances: `traverse → diagram` (convergence decision + complete evidence record) and `diagram → traverse` (persisted evidence available). The existing `traverse → diagram` code-change edge and `diagram → traverse` gradient-shift edge remain distinct transitions. Consequently, current adjacency counts change from 19 to 21 for `traverse`, and from 2 to 4 for `diagram`. The historical audit and ordering comparisons retain their baseline adjacency counts; these current counts describe the revised topology and must not be substituted into baseline audit reports.
 
 ## Auditor constraint
 
