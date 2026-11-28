@@ -42,7 +42,9 @@ flowchart TD
     EXPOSE --> CONSTRAIN : gradient identified
     CONSTRAIN --> TRAVERSE : tightest gate
     TRAVERSE --> RECONSTRUCT : fluid distinction
-    RECONSTRUCT --> TRAVERSE : converged
+    RECONSTRUCT --> TRAVERSE : evidence submitted
+    TRAVERSE --> DIAGRAM : convergence decision + complete evidence record
+    DIAGRAM --> TRAVERSE : persisted evidence available
     RECONSTRUCT --> SHIFT : challenged
     TRAVERSE --> ADEQUATE : writing code
     ADEQUATE --> TRAVERSE : test passes
