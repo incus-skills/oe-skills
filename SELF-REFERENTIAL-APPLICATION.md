@@ -48,7 +48,7 @@ For each skill:
 4. **Record:** preserve exact evidence, reasoning, policy notes, and unresolved questions. The auditor does not edit the skill or topology.
 5. **Revise separately:** if a later decision authorizes revision, dispatch the Skill Reviser as a separate perturbation. Re-audit the revised artifact in a separate operation.
 
-The auditor examines every numbered provision actually present in `POLICY.md` at the pinned commit. Apply all numbered provisions in `POLICY.md`; do not maintain a separate enumeration in this protocol. The auditor derives the provision identifiers and count from the policy file it reads. Rule 7 includes the conditionality principle (skill dissolution monitoring) as a sub-clause; it is not a separate Rule 7a provision. If that principle is later promoted to an independently testable provision, it receives its own number in `POLICY.md`.
+The auditor examines every numbered provision actually present in `POLICY.md` at the pinned commit. Apply all numbered provisions in `POLICY.md`; do not maintain a separate enumeration in this protocol. The auditor derives the provision identifiers and count from the policy file it reads. The conditionality principle (skill dissolution monitoring) is absent from the policy; it is a separate policy-level finding, not an operative sub-clause of Rule 7. If that principle is later promoted to an independently testable provision, it receives its own number in `POLICY.md`.
 
 ### Four-state classification
 
