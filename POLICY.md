@@ -22,7 +22,13 @@ Every persisted output must be re-derivable by a new agent with no conversation 
 
 ## 5. The Convergence Evidence Requirement
 
-No `convergence` mark without evidence: perturbation applied, what held, when, by whom.
+A convergence mark requires: perturbation applied, what held, when, by whom.
+
+Evidence components are owned by the instrument or agent that generates them.
+
+Components must be joined into one complete, attributable record before a convergence mark is assigned.
+
+The instrument assigning the convergence mark must verify completeness of the joined record. It must not infer, interpolate, or silently fill missing evidence. An incomplete join leaves convergence unmarked.
 
 ## 6. The Cascade Detection Requirement
 
