@@ -37,6 +37,15 @@ As subsequent reports arrive, compare each newly audited skill with pass 1 skill
 
 The Rule 5 topology revision adds two directed edge instances: `traverse → diagram` (convergence decision + complete evidence record) and `diagram → traverse` (persisted evidence available). The existing `traverse → diagram` code-change edge and `diagram → traverse` gradient-shift edge remain distinct transitions. Consequently, current adjacency counts change from 19 to 21 for `traverse`, and from 2 to 4 for `diagram`. The historical audit and ordering comparisons retain their baseline adjacency counts; these current counts describe the revised topology and must not be substituted into baseline audit reports.
 
+| Audited skill | Applicable provisions | Baseline adjacency | Revised topology adjacency |
+|---|---:|---:|---:|
+| `traverse` | 13 | 19 | 21 |
+| `reconstruct` | 13 | 3 | 3 |
+| `diagram` | 13 | 2 | 4 |
+| `constrain` | 12 | 6 | 6 |
+
+The applicable-provision and baseline-adjacency columns preserve the committed audit measurements. The revised-topology column is a current structural measurement, not a retroactive change to those reports.
+
 ## Auditor constraint
 
 The first audit of `skills/traverse/SKILL.md` is observation-only. The auditor returns evidence, per-provision results, classification, and policy notes. It does not edit `SKILL.md`, `POLICY.md`, or `SKILLS-TOPOLOGY.md`. Revision is a separate operation after the observation is committed.
