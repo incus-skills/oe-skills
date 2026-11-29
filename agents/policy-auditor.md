@@ -89,7 +89,7 @@ These provisions test different objects along distinct positional axes. They ope
 - **Rule 3 — instrument output sensitivity:** Given a changed *input position*, does the instrument's output change? The explicit exceptions are `anchor` and `calibrate`. Apply this test to each invocation of an instrument.
 - **Rule 10 — convergence projection invariance:** Given a proposed convergence, is the *projection* invariant under a changed *observer position*? Apply this test when a convergence mark is proposed.
 
-**Anti-interpretation:** Do not test Rule 3 by checking convergence invariance. Do not test Rule 10 by checking instrument output sensitivity. They test different objects on different axes. A Rule 3 result does not establish a Rule 10 result, or vice versa.
+**Anti-interpretation:** Do not test Rule 3 by checking convergence invariance. Do not test Rule 10 by checking instrument output sensitivity. They test different objects on different axes. A Rule 3 result does not establish a Rule 10 result, or vice versa. Do not apply the Rule 10 invariance test to an instrument that does not propose convergence.
 
 For Rule 3, identify the changed input position and the resulting output distinction (or explain why the evidence is insufficient). For Rule 10, identify the proposed projection, the observer-position change, and whether the projection remains invariant. Respect the Rule 3 exceptions; they are not exceptions to Rule 10.
 
