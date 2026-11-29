@@ -70,12 +70,20 @@ The ε assessment concerns recurrence of observed participation in this movement
 2. **Establish eligible opportunities.** Identify the movement-specific episodes in scope where the conditions for the movement to occur were present. Record the basis for eligibility.
 3. **Classify each candidate episode.** Record participation, non-participation, indeterminate, or not eligible, with the observable evidence and provenance. The first three are eligible opportunities; exclude not-eligible episodes from the population. Keep indeterminate cases explicit.
 4. **Establish independent events.** Deduplicate enactments by operational episode. Multiple participants or records from one shared enactment remain one event; separate episodes may count independently, including episodes involving the same agent.
-5. **Assess recurrence.** Examine established participation across the eligible-opportunity population, keeping non-participation and indeterminate observations visible. Do not infer a numeric ε or treat the current evidence as sufficient for a threshold merely because recurrence is observable.
+5. **Assess recurrence.** Count independent participation events for the named movement within its declared observation scope, keeping non-participation and indeterminate observations visible. The fixed operational threshold is ε = 3: three or more independent participation events meet the recurrence threshold. This is a definitional convention for pattern formation, not a statistical guarantee that coincidence has been excluded.
 6. **Record the assessment.** Preserve the movement, scope, opportunity classifications, independent event count, indeterminate observations, evidence, date, observer, and any threshold decision or reason no decision was made.
 
-The observation window and the treatment of changes in the eligible-opportunity population remain open measurement decisions. Record the scope actually used; do not silently assume a fixed window or compare populations as if their composition were unchanged.
+The observation window is the declared observation scope for the movement being calibrated; ε does not prescribe a universal duration or episode count. Apply the same fixed threshold (ε = 3) separately to each movement, using that movement's own participation count within its declared scope. Newly identified eligible opportunities do not erase established participation events or reset a count that has met the threshold. Retain new participation, non-participation, and indeterminate observations in the record. A materially changed movement definition or observation scope requires a separately identified calibration; do not silently carry the earlier result across that change.
 
 This section calibrates the pattern-formation threshold. The FP/FN and traversal-error procedure above calibrates adequacy and convergence thresholds. They are separate measurements.
+
+### Numeric threshold and first calibration result
+
+**ε = 3.** The collection's operational convention distinguishes one participation event as an occurrence, two as repetition, and three or more as recurrence. Three is the minimum count the collection treats as sufficient to identify a movement as recurrent for pattern formation and compression. This is a definitional and operational boundary, not a statistical claim that coincidence has been excluded.
+
+The threshold is fixed; the participation count is per movement and within that movement's declared observation scope. Meeting ε for one movement does not calibrate other movements.
+
+**First calibration result — bounded structural assessment:** Threshold met for bounded structural assessment within the declared observation scope. Five independent participation events observed; no non-participation or indeterminate episodes identified within that scope. ε = 3 is established for this movement and scope only.
 
 ## What this is NOT
 
@@ -91,7 +99,7 @@ This section calibrates the pattern-formation threshold. The FP/FN and traversal
 - Counting multiple participants, retries, or records from one shared enactment as independent events
 - Treating indeterminate opportunities as either participation or non-participation
 - Applying one movement's eligible-opportunity population to another movement
-- Setting a numeric ε before its observation window and population-change treatment are established
+- Treating ε as a universal threshold result rather than applying the fixed count separately to each movement and declared scope
 
 ## Verification Checklist
 
@@ -104,4 +112,4 @@ This section calibrates the pattern-formation threshold. The FP/FN and traversal
 - [ ] Eligible opportunities and their four-way classifications are recorded
 - [ ] Independent participation events are deduplicated by episode, not agent
 - [ ] Indeterminate observations remain explicit
-- [ ] Recurrence assessment and its evidence are recorded without inventing a numeric ε
+- [ ] Recurrence assessment is recorded against ε = 3, with the movement, scope, independent event count, and evidence
