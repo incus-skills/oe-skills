@@ -4,7 +4,7 @@
 
 This record preserves the independent baseline and bounded observation for the second external-application target. It does not revise the Stage 1 record and does not yet compare the two targets.
 
-**Current state:** The incus-skills target is pinned and its 26-file API-interface/module-contract boundary is inventoried. The bounded constrain observation is complete and recorded in audits/stage2-constraint.mmd. The target contains explicit endpoint contracts, shared API operation rules, module relationships, and a config-generation convention. Several internal disagreements in endpoint Async classifications are recorded as unresolved observations, not adjudicated against an external API specification. Traverse and diagram applicability remain indeterminate for the API-surface position hypothesis; neither operation has been attempted. No OE topology or binding has been produced. The target repository has not been modified.
+**Current state:** Stage 2 observation is closed for the pinned 26-file API-interface/module-contract boundary. The bounded constrain observation is complete and recorded in audits/stage2-constraint.mmd. Traverse and diagram were pre-assessed as indeterminate and not attempted: endpoint/state positions are a candidate substrate, but equivalence to code regions and code constraints is not established. The four internal Async disagreements remain unresolved. No OE topology or binding has been produced. The target repository has not been modified.
 
 ## Target selection and revision boundary
 
@@ -196,12 +196,12 @@ No code was traversed or changed. No gate was crossed. No cycle/convergence resu
 | bind-terrain | Absent and deferred | No specification exists in the current operational tree |
 | Target modification | None | Target repository remains unchanged |
 
-## Comparison status
+## Stage 2 closeout
 
-Cross-target comparison is **deferred** until this second observation is closed. The first target's result remains unchanged and independently recorded. Do not treat the current observations as proof that the relational framework is terrain-agnostic, nor treat the endpoint-position hypothesis as established.
+Stage 2 is **closed as a bounded observation**. Its closeout includes an applicable and completed constrain observation, plus indeterminate pre-assessments for traverse and diagram. Those two operations were not attempted. Closing the observation does not resolve whether API endpoint/state transitions can serve as positions or guards under the existing code-anchored instrument specifications; it preserves that question as indeterminate.
 
-The comparison input will be the two closed target-level results, not the first result plus a prediction about this target.
+The first target's closeout remains unchanged. Both target-level records are now available as independent inputs to cross-target comparison.
 
 ## Continuation entry
 
-The second target is pinned to incus-skills/incus-skills commit e9384162632acad6a6472ee06000b12d17de98a9, with the 26-file boundary listed above. The baseline inventory and constrain observation are complete. Preserve the four internal endpoint Async disagreements as unresolved target observations. The API endpoint/state position model remains a candidate; traverse and diagram are indeterminate and were not attempted because equivalence to code regions/constraints is not established. Do not compare with Stage 1 until the second observation is explicitly closed. The target repository was not modified.
+The second target is pinned to incus-skills/incus-skills commit e9384162632acad6a6472ee06000b12d17de98a9, with the 26-file boundary listed above. The baseline inventory and constrain observation are complete. Preserve the four internal endpoint Async disagreements as unresolved target observations. The API endpoint/state position model remains a candidate; traverse and diagram are indeterminate and were not attempted because equivalence to code regions/constraints is not established. Stage 2 is closed; cross-target comparison is recorded separately in audits/external-application-comparison.md. The target repository was not modified.
