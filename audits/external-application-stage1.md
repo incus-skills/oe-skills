@@ -4,7 +4,7 @@
 
 This record preserves the bounded baseline and current execution position for the first external-application target. It is a continuation artifact, not an application report.
 
-**Current state:** target baseline inventory is complete for the pinned subtree, and the bounded `constrain` observation is complete. Five cross-cutting gates are recorded in `audits/stage1-constraint.mmd`; entropy estimates and gradient intersection remain indeterminate. No OE topology has been constructed, no binding has been performed, and neither `traverse` nor `diagram` has been run.
+**Current state:** target baseline inventory is complete for the pinned subtree, and the bounded `constrain` observation is complete. Five cross-cutting gates and two distinct relationship types—chronological dependency and directional evidence—are recorded in `audits/stage1-constraint.mmd`. The graph is the OE's Draft consolidation of constraints distributed across the target documents, not a structure declared by the target. Entropy estimates and gradient intersection remain indeterminate. No OE topology has been constructed, no binding has been performed, and neither `traverse` nor `diagram` has been run.
 
 The external-application gate is cleared, not obligatory. Clearing the gate is permission to enter another terrain; it is not evidence that an application has begun.
 
@@ -115,12 +115,13 @@ These questions remain open. They are not findings and must not be answered from
 | Target's declared organisation | Observed | Not an OE topology |
 | Target navigation and references | Partially reconstructed | Only explicitly declared relations so far |
 | Relationships beyond declared navigation | Not assessed | Open observation |
-| `constrain` | Applied; bounded observation complete | Five cross-cutting gates recorded in `audits/stage1-constraint.mmd`; entropy estimates and gradient intersection indeterminate |
-| Constraint graph vs target navigation | Complementary | Target documents state the individual rules, but do not present the five cross-cutting gates as one unified dependency graph |
+| `constrain` | Applied; bounded observation complete | Five cross-cutting gates; chronological and directional-evidence edge types distinguished; entropy estimates and gradient intersection indeterminate |
+| Constraint graph vs target navigation | Complementary | OE's Draft consolidation makes five cross-cutting gates and their typed relationships explicit; target documents state the source constraints but do not declare this unified graph |
 | `bind-terrain` | Absent and deferred | No specification exists in the current operational tree; its possible future role is to formalise a recurrent re-binding operation. Its absence does not block use of existing instruments. |
 | `tension` | Not attempted | Deferred; no assumption about its specification or preconditions |
 | OE topology construction | Not attempted | No topology has been constructed |
 | Binding | Not attempted | No binding has been performed |
+| `traverse` | Next bounded operation; not started | Preconditions and applicability must be assessed independently against the pinned 22-file target |
 | External application | Commenced | The first instrument operation, `constrain`, has been completed within the pinned target boundary |
 
 ## Completed `constrain` observation
@@ -129,13 +130,13 @@ The bounded `constrain` operation is complete for this target and revision. Its 
 
 ### Five cross-cutting gates observed
 
-1. **User confirmation / authorisation.** Decisions requiring user input are confirmed before device-affecting work; backup scope is explicitly limited by the confirmed decision.
+1. **User confirmation / authorisation.** User confirmation is required before device access; backup scope is explicitly limited by the confirmed decision.
 2. **Verified backup and recovery.** Backup hashes must match and a recovery image/procedure must be available before subsequent persistent writes.
 3. **Debugging channel and recovery before risky experiments.** The process requires a working host-accessible shell/debug channel and automatic recovery before peripheral-register access or risky experiments.
 4. **Serial real-device peripheral testing.** Offline preparation may proceed in parallel, but real-device peripheral testing is limited to one peripheral at a time.
-5. **Evidence-based completion and cold-boot acceptance.** Lower-layer signals and offline checks do not establish usability; real-device results and cold-boot/clean-install evidence are required at the relevant completion boundaries.
+5. **Evidence-based completion.** Lower-layer signals and offline checks do not establish usability; real-device results and cold-boot/clean-install evidence are required at the relevant completion boundaries. Evidence from a particular peripheral test contributes to the relevant completion assessment without implying that all completion checks occur after that test.
 
-The target's own navigation already declares its stages, ordering, and several of these rules. The constraint graph is therefore **complementary, not wholly novel**: it consolidates cross-cutting gates and their dependency relations into one view that is distributed across the entrypoint, process, discipline, verification, and experience documents. It does not replace or duplicate the target's stage navigation.
+The target's own navigation already declares its stages, ordering, and several of these rules. The constraint graph is therefore **complementary, not wholly novel**: it is the OE's Draft consolidation of cross-cutting gates distributed across the entrypoint, process, discipline, verification, and experience documents. It makes the gates and their relationships explicit without attributing the unified graph to the target or replacing its stage navigation. The graph distinguishes chronological dependencies from directional evidence relationships.
 
 ### Required outputs that remain indeterminate
 
@@ -177,7 +178,7 @@ The next instrument operation is not implied by this completion. Any later `trav
 
 ## Continuation entry
 
-The baseline and bounded `constrain` observation are complete. Preserve the target pin and the explicit indeterminacy of entropy estimates and gradient intersection. Do not treat this graph as an OE topology or as authority to run `traverse` or `diagram`; each would require its own bounded assessment. `bind-terrain` remains absent and deferred.
+The baseline and bounded `constrain` observation are complete. The committed graph is the OE's Draft consolidation of five cross-cutting gates from the pinned target, with chronological dependency and directional evidence represented as distinct edge types. Preserve the target pin and the explicit indeterminacy of entropy estimates and gradient intersection. The graph is not an OE topology and does not substitute for the target's own navigation. The next bounded operation is `traverse`; it has not started. Read its instrument specification independently, assess its preconditions against the pinned 22-file subtree, and record applicability or inapplicability/indeterminacy before attempting traversal. `bind-terrain` remains absent and deferred.
 
 
 ## Diagram-policy correction — Stage 1 constraint graph
@@ -224,3 +225,30 @@ Required relationships:
 - **Syntax validation:** not yet performed with a Mermaid parser or renderer. No Mermaid parser/CLI is installed in the available working environment. GitHub rendering check remains pending.
 - **Semantic validation:** provisional comparison completed against Draft reference `STAGE1-CONSTRAIN-GRAPH-REF-01`; the required nodes and relationships above are represented. No independent live-project validation is claimed.
 - **Operation boundary:** this is correction and documentation of the `constrain` working artifact. It is not an OE `diagram` operation, does not construct OE topology, and does not modify the target repository.
+
+
+## `constrain` output convention — typed relationships
+
+The completed Stage 1 observation exposed two distinct relationships in the constraint graph. The `constrain` instrument's `constraint.mmd` output now records them with distinct Mermaid syntax:
+
+- **Chronological dependency:** solid directed edge `-->`. Use when the source gate must precede or be satisfied as a precondition for the destination gate.
+- **Directional evidence:** dotted directed edge `-.->`. Use when the source gate's output contributes evidence to the destination gate's assessment or completion claim, without asserting chronological precedence or a prerequisite.
+
+Each edge must carry a label describing its actual relationship. A one-way evidence flow must not be represented as a chronological dependency merely because it is directional. This is a small output-format clarification to `constrain`, grounded in the Stage 1 G4→G5 correction; it does not change `diagram-policy`.
+
+The distinction is now reflected in `skills/constrain/SKILL.md`. The Stage 1 graph uses solid arrows for G1→G2, G2→G3, and G3→G4, and a dotted directional arrow for G4→G5.
+
+## Next bounded operation: `traverse`
+
+**Status:** next; not started.
+
+Target remains `incus-skills/android-mainline-port`, branch `translation/english-reconstruction`, pinned commit `592b3e7412e175835c67ed6d2c13bddaaa9f2313`, subtree `translation/en/` (22 files).
+
+Before any traversal:
+1. Read `skills/traverse/SKILL.md` on its own terms, including its preconditions and required outputs.
+2. Assess whether the target contains a position space in the instrument's required sense. Do not assume that the nine-stage operational process or the experience library's domain groupings satisfy that precondition.
+3. Distinguish a sequence of operational stages from domain-specific positions, and determine whether either supports the gradient, tightest-gate, gate-crossing, and convergence concepts required by `traverse`.
+4. Assess each procedure component separately. In particular, the code-production step may be structurally inapplicable if no code-production task is present, but this is a hypothesis to test against the instrument specification and target—not a result to pre-record.
+5. Record applicability, inapplicability (with the absent structural precondition), indeterminacy, and any not-attempted steps separately.
+
+The likely outcome of partial applicability is only an expectation, not an observation. No position space, traversal gradient, tightest gate, convergence criterion, or traversal result has yet been established. The existing `constrain` result does not itself establish the preconditions for `traverse`.
