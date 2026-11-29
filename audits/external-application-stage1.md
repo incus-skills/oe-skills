@@ -122,6 +122,7 @@ These questions remain open. They are not findings and must not be answered from
 | OE topology construction | Not attempted | No topology has been constructed |
 | Binding | Not attempted | No binding has been performed |
 | `traverse` | Pre-assessment complete; operation inapplicable within pinned target boundary | Required code-anchored position space is absent from the 22-file documentation subtree; traversal not attempted |
+| `diagram` | Pre-assessment complete; operation inapplicable within pinned target boundary | Required code-region nodes and code-constraint guards are absent from the 22-file documentation subtree; diagram operation not attempted |
 | External application | Commenced | The first instrument operation, `constrain`, has been completed within the pinned target boundary |
 
 ## Completed `constrain` observation
