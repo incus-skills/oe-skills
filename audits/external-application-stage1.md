@@ -238,17 +238,51 @@ Each edge must carry a label describing its actual relationship. A one-way evide
 
 The distinction is now reflected in `skills/constrain/SKILL.md`. The Stage 1 graph uses solid arrows for G1→G2, G2→G3, and G3→G4, and a dotted directional arrow for G4→G5.
 
-## Next bounded operation: `traverse`
 
-**Status:** next; not started.
+## `traverse` pre-assessment — completed
 
-Target remains `incus-skills/android-mainline-port`, branch `translation/english-reconstruction`, pinned commit `592b3e7412e175835c67ed6d2c13bddaaa9f2313`, subtree `translation/en/` (22 files).
+**Assessment status:** complete. **Traversal status:** not attempted. The `traverse` invocation condition is met because the preceding `constrain` observation produced a constraint graph. The required position-space precondition is not met within this pinned target boundary.
 
-Before any traversal:
-1. Read `skills/traverse/SKILL.md` on its own terms, including its preconditions and required outputs.
-2. Assess whether the target contains a position space in the instrument's required sense. Do not assume that the nine-stage operational process or the experience library's domain groupings satisfy that precondition.
-3. Distinguish a sequence of operational stages from domain-specific positions, and determine whether either supports the gradient, tightest-gate, gate-crossing, and convergence concepts required by `traverse`.
-4. Assess each procedure component separately. In particular, the code-production step may be structurally inapplicable if no code-production task is present, but this is a hypothesis to test against the instrument specification and target—not a result to pre-record.
-5. Record applicability, inapplicability (with the absent structural precondition), indeterminacy, and any not-attempted steps separately.
+**Instrument read:** `skills/traverse/SKILL.md`, blob `6e5a5cee82a2f71c24bf0bddd8a2e82e599f5608` on `oe-skills/master`. Its use conditions include operation after `constrain` produces a constraint graph. Its procedure requires ingress at gradient ∩ tightest pending gate, node traversal with code observation and inline `reconstruct`/`adequate`/`diagram`, gate crossing, cycle detection, and termination.
 
-The likely outcome of partial applicability is only an expectation, not an observation. No position space, traversal gradient, tightest gate, convergence criterion, or traversal result has yet been established. The existing `constrain` result does not itself establish the preconditions for `traverse`.
+**Relevant linked specifications read for the inline procedure:**
+- `skills/reconstruct/SKILL.md`, blob `58ced8896d04533bcb6294f184ad4a9c1b9faa9b`: re-derive a distinction from current conditions, perturb at least one axis, classify, and record evidence on a diagram node.
+- `skills/adequate/SKILL.md`, blob `2c747eddac0b2e33df27de58a312a28e7bc96523`: code-level adequacy through a failing test, minimal passing code, and optional behavior-preserving refactor.
+- `skills/diagram/SKILL.md`, blob `6139f519b07515ca04c69c927fbbe68d82cb6363`: every traversal node corresponds to a code region and every guard to a code constraint; diagram changes are committed alongside code.
+- `skills/shift/SKILL.md`, blob `33a7a659385ce9875981a36bad7b8abcfc3f9fde`: read to establish the escalation destination for a detected cycle or convergence challenge; no `shift` operation was performed.
+
+### Position-space assessment
+
+The pinned target is a documentation subtree, not a code-bearing project. Its candidate structures do not satisfy the position model required by the current `traverse` procedure:
+
+- `references/process.md` defines stages 0–8 as operational phases with goals, ordered activities, outputs, and completion criteria. It explicitly allows some parallel work (Stage 1 with the latter part of Stage 0; native display takeover alongside Stage 4; offline Stage 6 preparation in parallel with other work). This is a process sequence with branches, not a set of code-region positions.
+- `experience/README.md` defines the experience files as domain-organised knowledge: recommended routes, completion criteria, and pitfalls. `patterns.md` is a problem-category taxonomy. These are document-navigation categories, not code positions or a current traversal path.
+- The `traverse` node procedure says to inspect code at each position. The linked `diagram` specification makes the structural correspondence explicit: each node must map to a code region and each guard to a code constraint. The target subtree contains no code regions or code constraints to anchor those nodes and guards.
+
+The stages and domains therefore support navigation through the target's documentation, but do not establish a `traverse`-compatible position space. This is a terrain-specificity finding about the current instrument specification and this bounded target; it is not a claim that stage/domain navigation is useless, nor a universal claim about every possible traversal instrument.
+
+### Component applicability
+
+| `traverse` component | Assessment | Basis / boundary |
+|---|---|---|
+| Invocation condition | Applicable | The prior `constrain` operation produced a constraint graph. This satisfies a stated `When to Use` condition, but does not by itself establish the position-space precondition. |
+| Step 1 — ingress / available positions | Inapplicable as `traverse` ingress; dynamic inputs indeterminate | Stage and domain navigation exists, but there are no code-region positions or traversal diagram. Gradient intersection and tightest pending gate remain indeterminate; the constraint graph records no live project state, entropy ordering, or gradient. |
+| Step 2a — observe code at each node | Inapplicable | No code regions exist within the pinned 22-file documentation subtree. |
+| Step 2b — inline `reconstruct` | Indeterminate; not attempted | The target contains documented distinctions and rules, but no active project conditions, traversal nodes, or perturbation context from which to independently re-derive and classify a node distinction. No reconstruction claim is made. |
+| Step 2c — inline `adequate` | Inapplicable | The step requires a code-writing node and a code-level failing/passing test. Neither exists within this target boundary. |
+| Step 2d — inline `diagram` update | Inapplicable | The linked diagram contract requires nodes to correspond to code regions and guards to code constraints, and couples the diagram commit to the code change. Those structural counterparts are absent. |
+| Step 3 — gate crossing | Indeterminate; not attempted | Five documented cross-cutting gates and their dependency/evidence relationships exist, but live satisfaction is unknown. The target/constraint graph does not classify them as structural, contingent, or unsatisfiable for a live traversal. |
+| Step 4 — cycle detection | Not attempted | No traversal path or visited-position history exists against which a return with changed or unchanged distinction could be assessed. |
+| Step 5 — termination | Not attempted; required conditions indeterminate | There is no active traversal, implemented distinction set, live gate state, or measured gradient against which the termination conditions can be evaluated. |
+
+### Result and boundary
+
+- **Overall `traverse` applicability:** inapplicable to the pinned `translation/en/` target in its current form. The absent structural precondition is a code-anchored position space (code regions as positions and code constraints as guards), not merely a missing request to produce code.
+- **Partial navigation applicability:** not established. The stage/domain structure is usable for document navigation, but substituting it for code-region positions would change the instrument's node model rather than demonstrate that the current procedure operates on this terrain.
+- **No traversal was performed.** No code was produced or changed; no traversal diagram or OE topology was created; no gates were crossed; no cycle or convergence result was claimed; no `reconstruct`, `adequate`, `diagram`, or `shift` operation was executed.
+- The target repository and its pinned subtree were not modified.
+- The existing `constrain` graph remains complementary to target navigation. Its live gate satisfaction, entropy ordering, and gradient intersection remain indeterminate.
+
+## Current continuation
+
+The baseline inventory and `constrain` observation remain complete. The bounded `traverse` pre-assessment is now complete and finds the current instrument inapplicable to this documentation-only target because its required code-anchored position space is absent. Traversal itself was not attempted. The next item in the previously agreed sequence is the separate `diagram` observation; it has not started. Target identity remains `incus-skills/android-mainline-port`, branch `translation/english-reconstruction`, commit `592b3e7412e175835c67ed6d2c13bddaaa9f2313`, subtree `translation/en/` (22 files). `bind-terrain` remains absent and deferred.
