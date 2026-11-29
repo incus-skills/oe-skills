@@ -42,7 +42,7 @@ The Rule 5 topology revision adds two directed edge instances: `traverse → dia
 | `traverse` | 13 | 19 | 21 |
 | `reconstruct` | 13 | 3 | 3 |
 | `diagram` | 13 | 2 | 4 |
-| `constrain` | 12 | 6 | 6 |
+| `constrain` | 12 | 6 | 7 |
 
 The applicable-provision and baseline-adjacency columns preserve the committed audit measurements. The revised-topology column is a current structural measurement, not a retroactive change to those reports.
 

@@ -43,7 +43,7 @@ flowchart TD
     CONSTRAIN --> TRAVERSE : tightest gate
     TRAVERSE --> RECONSTRUCT : fluid distinction
     RECONSTRUCT --> TRAVERSE : evidence submitted
-    TRAVERSE --> DIAGRAM : convergence decision + complete evidence record
+    TRAVERSE --> DIAGRAM : convergence decision + complete evidence record + cascade state
     DIAGRAM --> TRAVERSE : persisted evidence available
     RECONSTRUCT --> SHIFT : challenged
     TRAVERSE --> ADEQUATE : writing code
@@ -58,6 +58,7 @@ flowchart TD
     TRAVERSE --> SHIFT : unsatisfiable gate
     SHIFT --> TRAVERSE : resolved
     TRAVERSE --> CONSTRAIN : new constraint
+    TRAVERSE --> CONSTRAIN : cascade state
     CONSTRAIN --> SORT : multiple issues
     SORT --> TRAVERSE : next issue
     TRAVERSE --> RE_ENTER : session ending
@@ -97,22 +98,23 @@ flowchart TD
 
 ## Gates
 
-| Skill | Gate | Type |
-|---|---|---|
-| entrain | anchor established | structural |
-| entrain-existing | anchor + diagrams exist | structural |
-| constrain | distinction list exists | structural |
-| traverse | constraint graph + gradient | structural |
-| reconstruct | specific distinction to test | contingent |
-| adequate | code exists at node | structural |
-| diagram | code change occurred | structural |
-| shift | constrained delta exists | contingent |
-| perturb | design decision, entropy > 3 | contingent |
-| follow-gradient | failure observed | contingent |
-| re-enter | session has occurred | structural |
-| re-attribute | session ending | structural |
-| calibrate | re-enter evidence exists | structural |
-| project | tests pass + diagram updated | structural |
-| sort-constraints | constraint graph + issues positioned | structural |
-| expand-position-space | gap identified | contingent |
-| extend-skills | recurring pattern identified | contingent |
+| Skill | Gate | Scope | Type | Condition | Resolution |
+|---|---|---|---|---|---|
+| entrain | anchor established | position | structural | anchor established | — |
+| entrain-existing | anchor + diagrams exist | position | structural | anchor + diagrams exist | — |
+| constrain | distinction list exists | position | structural | distinction list exists | — |
+| traverse | constraint graph + gradient | position | structural | constraint graph + gradient | — |
+| reconstruct | specific distinction to test | position | contingent | specific distinction to test | — |
+| adequate | code exists at node | position | structural | code exists at node | — |
+| diagram | code change occurred | edge | structural | code change occurred | — |
+| shift | constrained delta exists | position | contingent | constrained delta exists | — |
+| perturb | design decision, entropy > 3 | position | contingent | design decision, entropy > 3 | — |
+| follow-gradient | failure observed | edge | contingent | failure observed | — |
+| re-enter | session has occurred | edge | structural | session has occurred | — |
+| re-attribute | session ending | edge | structural | session ending | — |
+| calibrate | re-enter evidence exists | position | structural | re-enter evidence exists | — |
+| project | tests pass + diagram updated | position | structural | tests pass + diagram updated | — |
+| sort-constraints | constraint graph + issues positioned | position | structural | constraint graph + issues positioned | — |
+| expand-position-space | gap identified | position | contingent | gap identified | — |
+| extend-skills | recurring pattern identified | position | contingent | recurring pattern identified | — |
+| traverse | Cascade halt | cycle | blocking | 3+ returns in the same drift cycle, without new gate satisfaction or gradient shift | `constrain` re-evaluation; if unchanged, agent intervention |

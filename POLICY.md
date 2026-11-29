@@ -34,6 +34,10 @@ The instrument assigning the convergence mark must verify completeness of the jo
 
 Drift cycle (traverse → reconstruct → shift → traverse, 3+ times without progress) must be detected and escalated.
 
+A drift cycle is detected by the instrument performing the traversal, using the threshold: 3+ returns in the same drift cycle without new gate satisfaction or gradient shift.
+On detection, the traversal submits the cascade state to `constrain` for re-evaluation. If the constraint landscape has materially changed, traversal resumes. If it has not, traversal halts and escalates to the agent.
+The cascade state is persisted in the diagram.
+
 ## 7. The Self-Modification Governance
 
 `extend-skills` is the only skill that may modify `SKILLS-TOPOLOGY.md`.
