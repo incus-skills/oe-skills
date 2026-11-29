@@ -4,7 +4,7 @@
 
 This record preserves the bounded baseline and current execution position for the first external-application target. It is a continuation artifact, not an application report.
 
-**Current state:** target baseline inventory is complete for the pinned subtree, and the bounded `constrain` observation is complete. Five cross-cutting gates and two distinct relationship types—chronological dependency and directional evidence—are recorded in `audits/stage1-constraint.mmd`. The graph is the OE's Draft consolidation of constraints distributed across the target documents, not a structure declared by the target. Entropy estimates and gradient intersection remain indeterminate. No OE topology has been constructed, no binding has been performed, and neither `traverse` nor `diagram` has been run.
+**Current state:** Stage 1 observation for this pinned target is closed. The baseline inventory and bounded `constrain` observation are complete. `traverse` and `diagram` have both been assessed as inapplicable within this documentation-only target boundary and were not attempted. Five cross-cutting gates and two distinct relationship types—chronological dependency and directional evidence—are recorded in `audits/stage1-constraint.mmd`. The graph is the OE's Draft consolidation of constraints distributed across the target documents, not a structure declared by the target. Entropy estimates and gradient intersection remain indeterminate. No OE topology has been constructed and no binding has been performed.
 
 The external-application gate is cleared, not obligatory. Clearing the gate is permission to enter another terrain; it is not evidence that an application has begun.
 
@@ -283,6 +283,34 @@ The stages and domains therefore support navigation through the target's documen
 - The target repository and its pinned subtree were not modified.
 - The existing `constrain` graph remains complementary to target navigation. Its live gate satisfaction, entropy ordering, and gradient intersection remain indeterminate.
 
+## `diagram` pre-assessment — complete
+
+**Assessment status:** complete. **Diagram operation:** inapplicable; not attempted.
+
+The `diagram` specification was read at `oe-skills/master`, blob `6139f519b07515ca04c69c927fbbe68d82cb6363`. Its required representation is code-anchored: every node must correspond to a code region and every guard to a code constraint; diagram changes are committed alongside the corresponding code change.
+
+Within the pinned `translation/en/` subtree (22 documentation files), there are no code regions or code constraints to serve as those required referents. The target's process stages, domain experience documents, and problem-pattern taxonomy provide bounded document navigation, but they do not satisfy the `diagram` instrument's code-anchored node/guard contract. The structural precondition is therefore absent.
+
+This is the same terrain boundary identified by the `traverse` pre-assessment, not an independent claim that documentation cannot be diagrammed. The `constrain` output `audits/stage1-constraint.mmd` is not a `diagram` operation: it is the graph produced by `constrain`, and it remains the OE's Draft consolidation of distributed target constraints rather than OE topology or a code map.
+
+No diagram operation was performed. No traversal or constraint diagram was edited under `diagram`; no code was changed; no OE topology was constructed; the target repository was not modified.
+
+## Stage 1 closeout — `android-mainline-port` documentation subtree
+
+**Target:** `incus-skills/android-mainline-port`, branch `translation/english-reconstruction`, pinned commit `592b3e7412e175835c67ed6d2c13bddaaa9f2313`, subtree `translation/en/` (22 files).
+
+| Instrument | Result | Reason |
+|---|---|---|
+| `constrain` | Applicable; observation complete | Five cross-cutting gates identified; chronological dependency and directional evidence distinguished. The graph is complementary to target navigation. |
+| `traverse` | Inapplicable; not attempted | Required code-anchored position space is absent. The target has process/domain navigation but no code-region positions or code-constraint guards. |
+| `diagram` | Inapplicable; not attempted | Required code-region nodes and code-constraint guards are absent. |
+
+**Bounded result:** the `constrain` relational observation transferred to this documentation target. The current `traverse` and `diagram` instruments did not, because their code-anchored position substrate is absent. This establishes applicability of `constrain` on this one target; it does not establish that relational observation is terrain-agnostic or universally transferable. The broader transfer claim remains a hypothesis for cross-target testing.
+
+**Interpretive boundary:** the code-anchoring in `traverse`/`diagram` is treated as an instrument response to the unbounded position space of code, not as an instrument defect. The documentation target's bounded document navigation does not create that same pressure. Inapplicability here is therefore target-relative and structural.
+
+**Next comparison:** do not construct a cross-target generalisation from this single observation. Select and assess the next target independently, preserving its own revision boundary and vocabulary. After a second target has been observed, compare instrument applicability and the presence/absence of the relevant terrain pressures. Candidate targets remain `heredoc-policy`/`diagram-policy` (joint policy-artifact target) or `incus-skills` (operational collection); no next target is selected by this closeout.
+
 ## Current continuation
 
-The baseline inventory and `constrain` observation remain complete. The bounded `traverse` pre-assessment is now complete and finds the current instrument inapplicable to this documentation-only target because its required code-anchored position space is absent. Traversal itself was not attempted. The next item in the previously agreed sequence is the separate `diagram` observation; it has not started. Target identity remains `incus-skills/android-mainline-port`, branch `translation/english-reconstruction`, commit `592b3e7412e175835c67ed6d2c13bddaaa9f2313`, subtree `translation/en/` (22 files). `bind-terrain` remains absent and deferred.
+Stage 1 observation for the pinned `android-mainline-port` English documentation subtree is closed. Baseline inventory and `constrain` are complete; `traverse` and `diagram` are inapplicable and were not attempted for the code-anchoring reasons recorded above. No OE topology or binding was produced, and the target repository was not modified. The next action is selection and independent baseline definition of a second target; cross-target comparison should follow that observation, not precede it. `bind-terrain` remains absent and deferred.
