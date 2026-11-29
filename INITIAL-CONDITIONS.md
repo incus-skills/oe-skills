@@ -19,6 +19,8 @@ There is no separate Rule 7a. The conditionality principle is absent from the po
 
 The topology file is the version at OE baseline `558062c`. Its current graph does not show an explicit `map-entropy` node, although `map-entropy` is in the 26-skill inventory. Preserve this as an observed topology discrepancy. Do not modify the topology as part of the observation-only first audit or silently infer the missing node's relationships.
 
+This was a baseline observation, not a permanent prohibition on repair. The subsequent `extend-skills` topology update adds the existing `map-entropy` instrument as a node and records its three declared session relationships.
+
 ## Classification states
 
 - **Converged:** every applicable provision passes with specific evidence.
@@ -36,16 +38,23 @@ Provisional traversal hypothesis, not verified dependency ordering. Compare two 
 
 As subsequent reports arrive, compare each newly audited skill with pass 1 skills. Both dimensions higher falsifies the ordering; only one higher challenges it. Record comparisons when evidence becomes available. Infer no counts for unaudited skills. On falsification, record the result, reorder remaining passes, and commit a snapshot.
 
-The Rule 5 topology revision adds two directed edge instances: `traverse → diagram` (convergence decision + complete evidence record) and `diagram → traverse` (persisted evidence available). The existing `traverse → diagram` code-change edge and `diagram → traverse` gradient-shift edge remain distinct transitions. Consequently, current adjacency counts change from 19 to 21 for `traverse`, and from 2 to 4 for `diagram`. The historical audit and ordering comparisons retain their baseline adjacency counts; these current counts describe the revised topology and must not be substituted into baseline audit reports.
+The Rule 5 topology revision adds two directed edge instances: `traverse → diagram` (convergence decision + complete evidence record) and `diagram → traverse` (persisted evidence available). The existing `traverse → diagram` code-change edge and `diagram → traverse` gradient-shift edge remain distinct transitions. A subsequent Rule 6 revision adds one directed edge instance, `traverse → constrain` (cascade state); it also extends the label on the existing `traverse → diagram` edge and does not add a second edge there.
 
-| Audited skill | Applicable provisions | Baseline adjacency | Revised topology adjacency |
-|---|---:|---:|---:|
-| `traverse` | 13 | 19 | 21 |
-| `reconstruct` | 13 | 3 | 3 |
-| `diagram` | 13 | 2 | 4 |
-| `constrain` | 12 | 6 | 7 |
+The historical baseline adjacency for `traverse` was originally recorded as 19. Recounting the graph at baseline commit `558062c` subsequently established a corrected baseline graph count of 20. The Rule 5 and Rule 6 additions therefore bring `traverse` to 23 in the revised topology, not 21. Preserve the original recorded measurement as historical audit data; use the corrected graph count to explain the carried-forward undercount.
 
-The applicable-provision and baseline-adjacency columns preserve the committed audit measurements. The revised-topology column is a current structural measurement, not a retroactive change to those reports.
+The `map-entropy` topology update adds three directed edge instances, grounded in its declared handoff relationships: `re-enter → map-entropy` (written at session end), `map-entropy → entrain-existing` (read at session start), and `traverse → map-entropy` (new position consumed or opened). The table distinguishes the original historical record, the corrected baseline graph count, the revised topology before this addition, and the resulting counts after the addition.
+
+| Audited skill | Applicable provisions | Historical baseline (as recorded) | Corrected baseline graph count | Revised topology (current) | After `map-entropy` |
+|---|---:|---:|---:|---:|---:|
+| `traverse` | 13 | 19 (undercount) | 20 | 23 | 24 |
+| `reconstruct` | 13 | 3 | 3 | 3 | 3 |
+| `diagram` | 13 | 2 | 2 | 4 | 4 |
+| `constrain` | 12 | 6 | 6 | 7 | 7 |
+| `entrain-existing` | — | — | — | 3 | 4 |
+| `re-enter` | — | — | — | 5 | 6 |
+| `map-entropy` | — | — | — | 0 | 3 |
+
+The `traverse` historical baseline value of 19 is the originally recorded measurement. It was subsequently found to undercount by one; the corrected graph count at baseline `558062c` is 20. The `entrain-existing`, `re-enter`, and `map-entropy` rows are current topology measurements, not historical baseline corrections. The applicable-provision and historical-baseline columns preserve the committed audit record; later topology measurements do not retroactively change those reports.
 
 ## Auditor constraint
 

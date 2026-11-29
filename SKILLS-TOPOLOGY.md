@@ -22,6 +22,7 @@ flowchart TD
     PERTURB[perturb]
     FOLLOW[follow-gradient]
     RE_ENTER[re-enter]
+    MAP_ENTROPY[map-entropy]
     RE_ATTR[re-attribute]
     ROUTE[route-position]
     CALIBRATE[calibrate]
@@ -62,6 +63,9 @@ flowchart TD
     CONSTRAIN --> SORT : multiple issues
     SORT --> TRAVERSE : next issue
     TRAVERSE --> RE_ENTER : session ending
+    RE_ENTER --> MAP_ENTROPY : written at session end
+    MAP_ENTROPY --> ENTRAIN_EXISTING : read at session start
+    TRAVERSE --> MAP_ENTROPY : new position consumed or opened
     RE_ENTER --> DIAGRAM : topology updated
     RE_ENTER --> CALIBRATE : thresholds
     CALIBRATE --> RE_ATTR : updated
