@@ -39,7 +39,7 @@ Calibration has two distinct targets:
 
 **Eligible-opportunity population:** the set of movement-specific episodes in the declared scope in which the conditions for that movement to occur were present. It is not the whole collection's activity and is not limited to episodes in which participation occurred.
 
-Each eligible opportunity is recorded in one of four categories:
+Screen each candidate episode in the declared scope into one of four categories. The first three categories are eligible opportunities and form the movement-specific population; the fourth is excluded from that population:
 
 - **Participation:** the movement was enacted and an observable trace establishes it.
 - **Non-participation:** the opportunity existed and the evidence establishes that the movement was not enacted.
@@ -68,7 +68,7 @@ The ε assessment concerns recurrence of observed participation in this movement
 
 1. **Identify the calibration target.** Name the candidate movement or set of movements and declare the observation scope.
 2. **Establish eligible opportunities.** Identify the movement-specific episodes in scope where the conditions for the movement to occur were present. Record the basis for eligibility.
-3. **Classify each opportunity.** Record participation, non-participation, indeterminate, or not eligible, with the observable evidence and provenance. Keep indeterminate cases explicit.
+3. **Classify each candidate episode.** Record participation, non-participation, indeterminate, or not eligible, with the observable evidence and provenance. The first three are eligible opportunities; exclude not-eligible episodes from the population. Keep indeterminate cases explicit.
 4. **Establish independent events.** Deduplicate enactments by operational episode. Multiple participants or records from one shared enactment remain one event; separate episodes may count independently, including episodes involving the same agent.
 5. **Assess recurrence.** Examine established participation across the eligible-opportunity population, keeping non-participation and indeterminate observations visible. Do not infer a numeric ε or treat the current evidence as sufficient for a threshold merely because recurrence is observable.
 6. **Record the assessment.** Preserve the movement, scope, opportunity classifications, independent event count, indeterminate observations, evidence, date, observer, and any threshold decision or reason no decision was made.
