@@ -4,7 +4,7 @@
 
 This record preserves the independent baseline and bounded observation for the second external-application target. It does not revise the Stage 1 record and does not yet compare the two targets.
 
-**Current state:** Stage 2 observation is closed for the pinned 26-file API-interface/module-contract boundary. The bounded constrain observation is complete and recorded in audits/stage2-constraint.mmd. Traverse and diagram were pre-assessed as indeterminate and not attempted: endpoint/state positions are a candidate substrate, but equivalence to code regions and code constraints is not established. The four internal Async disagreements remain unresolved. No OE topology or binding has been produced. The target repository has not been modified.
+**Current state:** Stage 2 observation is closed for the pinned 26-file API-interface/module-contract boundary. The bounded constrain observation is complete and recorded in audits/stage2-constraint.mmd. Reading the current traverse and diagram specifications resolves the API-position question: both require code-anchored positions/guards, so API endpoint declarations and operation states are not qualifying substitutes. Their application to the API surface is inapplicable under the current specifications; neither operation was attempted. The four Async declaration groups are recorded as open development items in the stated work-in-progress target, not as defects requiring external adjudication. The graph has a dual role as OE observation record and development aid. No OE topology or binding has been produced. The target repository has not been modified.
 
 ## Target selection and revision boundary
 
@@ -139,16 +139,16 @@ The graph records the following chronological dependencies:
 
 It separately records a directional evidence relationship: the config partition outputs provide evidence for module-level config assignment. This is not represented as a chronological prerequisite for API invocation.
 
-### Internal endpoint-contract disagreements
+### Open Async declaration items — development feedback
 
-The bounded target contains disagreements that are relevant to the endpoint contract but are not resolved by this observation:
+The target is identified in the assessment context as a work in progress. On that basis, the following four groups are recorded as **open development items**: declarations present in the target's content whose completion/consistency remains to be resolved by the target's own development. They are not classified as defects in a finished artifact, and this observation does not adjudicate them against an external API authority.
 
 - networks/SKILL.md says network create, delete, and update are asynchronous; the corresponding endpoint-table rows mark all three Async: no.
 - images/SKILL.md says export is asynchronous; the endpoint table marks GET /1.0/images/{fingerprint}/export Async: no.
 - storage/SKILL.md says pool creation is asynchronous; the endpoint table marks create pool Async: no.
 - instances/SKILL.md says every state-changing endpoint returns 202; its endpoint table marks PATCH /1.0/instances/{name} Async: no. The shared async reference separately records a synchronous config-PATCH exception.
 
-These are intra-target textual discrepancies. No upstream Incus REST API specification or live server was consulted to adjudicate which statement is correct. The graph therefore records an unresolved contract-consistency condition, not a product/API defect.
+These are observed open items in the target's current development state. The target author/development process owns their resolution. If those declarations are later resolved, the target's own interface records and any development-facing copy of this graph should be updated together as appropriate. That future update is not an OE action and has not been performed here.
 
 ### Dynamic outputs that remain indeterminate
 
@@ -164,17 +164,18 @@ No entropy scale or live state has been inferred from static documentation.
 
 constrain is **applicable** to this target as a way to consolidate explicit interface, lifecycle, capability, scope, composition, and generation constraints. Dynamic ranking and gradient outputs remain indeterminate for lack of live task/server evidence.
 
-## traverse and diagram pre-assessment
+## Position-model specification reading: traverse and diagram
 
-The target presents a candidate position substrate not present in the first documentation-only target: endpoint intents and invocations, plus explicit operation/session transitions and contract fields that could function as guards. The seven endpoint tables contain 109 invocation rows. The async operation lifecycle and WebSocket session rules add state transitions across those invocations.
+The current instrument specifications were read directly to resolve whether code-anchoring is definitional or merely an example of a general position model.
 
-However, the instrument specifications still matter:
-- traverse says to inspect code at each position and produces code as its deterministic output.
-- diagram requires every node to correspond to a code region and every guard to a code constraint.
+- traverse/SKILL.md describes movement through position space as producing code as its deterministic output. Step 2a says: “Look at the code. Note what's visible.” Its inline adequacy step is red-green-refactor, and the diagram is updated alongside code.
+- diagram/SKILL.md states that every node must correspond to a code region and every guard to a code constraint. Its common pitfalls include creating phantom nodes without corresponding code regions. The specification does not define a terrain-neutral bounded-state unit that may replace a code region.
 
-The endpoint tables are interface declarations and invocation contracts, not the Incus server's implementation regions. The bounded target does include Python generation scripts, but those implement config parsing/emission; they are not the server-side implementation of the API endpoints. Treating an endpoint invocation or operation state as a code region would therefore be a proposed extension/interpretation of the instrument's position model, not an established equivalence.
+Under the current specifications, code-anchoring is an operative instrument requirement, not an established terrain-specific example. Generalizing it to API endpoint states would change the instrument contract and require an explicit specification decision; it cannot be presented as a one-line clarification of an already defined general model.
 
-**Result for both instruments: indeterminate; not attempted.** The API surface provides a plausible endpoint/state position model and contract guards, but the current instrument specifications do not explicitly establish that these substitute for code regions and code constraints. No traversal path, active task gradient, or code-change requirement is present. This observation preserves the question for later assessment; it does not force either applicability or inapplicability.
+The 109 endpoint rows, async operation lifecycle and WebSocket session transitions are genuine interface/state structure, but endpoint declarations are not the Incus server's implementation code regions. Their contract fields do not, by themselves, satisfy diagram's code-constraint referent. The three included Python scripts are code regions, but implement config parsing and generation, not the API endpoints; they do not convert the API surface into source-code positions.
+
+**Result for the API endpoint/state position hypothesis: inapplicable under the current traverse and diagram specifications.** Neither operation was attempted. This is a bounded result about treating API declarations and operation states as substitutes for code regions/constraints. It is not a claim that the entire 26-file corpus contains no code or that a separate task focused on the included Python scripts could never use these instruments. No such script-focused traversal was selected or attempted.
 
 No code was traversed or changed. No gate was crossed. No cycle/convergence result was produced. No diagram operation was performed.
 
@@ -188,20 +189,31 @@ No code was traversed or changed. No gate was crossed. No cycle/convergence resu
 | Target-declared organisation | Observed | Not an OE topology |
 | Endpoint inventory | Complete | 109 rows across seven module endpoint tables |
 | constrain | Applied; bounded observation complete | Eight gates and typed relationships recorded |
-| Endpoint Async consistency | Unresolved observation | Four cross-file disagreement groups recorded; no external adjudication |
-| traverse | Indeterminate; not attempted | Endpoint/state positions are plausible, but equivalence to code regions is not established |
-| diagram | Indeterminate; not attempted | Contract guards are present, but equivalence to code constraints/code-region nodes is not established |
+| Async declarations | Open development items | Four groups in the stated work-in-progress target; resolution belongs to target development |
+| traverse | API-position hypothesis inapplicable; not attempted | Current spec requires code observation/production; API endpoint declarations are not server implementation code regions |
+| diagram | API-position hypothesis inapplicable; not attempted | Current spec requires code-region nodes and code-constraint guards |
 | OE topology construction | Not attempted | No topology has been constructed |
 | Binding | Not attempted | No binding has been performed |
 | bind-terrain | Absent and deferred | No specification exists in the current operational tree |
 | Target modification | None | Target repository remains unchanged |
 
+## Dual output of the Stage 2 observation
+
+The observation has two distinct outputs:
+
+| Output | Audience | Content |
+|---|---|---|
+| Framework transfer result | OE collection | constrain applicable; API endpoint/state substitution for traverse/diagram inapplicable under current code-anchored specifications; no OE topology or binding |
+| Development feedback | incus-skills target development | Eight consolidated constraint areas, four open Async declaration groups, and the config partition/generation provenance chain |
+
+The graph at audits/stage2-constraint.mmd is an OE observation artifact and can also be used as a development aid. It does not modify the target or transfer ownership of its development items to OE. If the target author resolves the four Async groups, the target's own interface records and any development-facing graph copy should be updated by that development process.
+
 ## Stage 2 closeout
 
-Stage 2 is **closed as a bounded observation**. Its closeout includes an applicable and completed constrain observation, plus indeterminate pre-assessments for traverse and diagram. Those two operations were not attempted. Closing the observation does not resolve whether API endpoint/state transitions can serve as positions or guards under the existing code-anchored instrument specifications; it preserves that question as indeterminate.
+Stage 2 is **closed as a bounded observation**. constrain was applicable and completed. The specification reading establishes that the current traverse and diagram contracts are code-anchored; treating API endpoint/state declarations as their positions/guards is inapplicable under those contracts. Neither operation was attempted. A generalized bounded-state position model remains a possible future instrument-design decision, not a result of this observation.
 
-The first target's closeout remains unchanged. Both target-level records are now available as independent inputs to cross-target comparison.
+The first target's closeout remains unchanged. Both target-level records are available as independent inputs to cross-target comparison.
 
 ## Continuation entry
 
-The second target is pinned to incus-skills/incus-skills commit e9384162632acad6a6472ee06000b12d17de98a9, with the 26-file boundary listed above. The baseline inventory and constrain observation are complete. Preserve the four internal endpoint Async disagreements as unresolved target observations. The API endpoint/state position model remains a candidate; traverse and diagram are indeterminate and were not attempted because equivalence to code regions/constraints is not established. Stage 2 is closed; cross-target comparison is recorded separately in audits/external-application-comparison.md. The target repository was not modified.
+The second target is pinned to incus-skills/incus-skills commit e9384162632acad6a6472ee06000b12d17de98a9, with the 26-file boundary listed above. The baseline inventory and constrain observation are complete. The four Async groups are open development items in the stated work-in-progress target, not defects submitted for external adjudication. The API endpoint/state position hypothesis is inapplicable under the current code-anchored traverse/diagram specifications; neither operation was attempted. The graph serves both as the OE constraint-observation record and as a development aid for the target author. Stage 2 is closed; cross-target comparison is recorded separately in audits/external-application-comparison.md. The target repository was not modified.

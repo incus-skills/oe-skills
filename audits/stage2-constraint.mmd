@@ -10,11 +10,12 @@ flowchart LR
 %% Instrument revision: blob c2b53182a222c757785dfac72fadae022da5224b
 %%
 %% This is constrain's working constraint graph, not an OE topology.
-%% It consolidates constraints declared across the bounded target files.
+%% It consolidates constraints declared across the bounded target files and is also useful as a
+%% development aid for the target author; no target files have been changed.
 %% Live satisfaction is unknown; entropy and gradient outputs are indeterminate.
 
     G1["G1 · Interface separation<br/>Type: structural boundary<br/>Documented state: interface pointer and per-module endpoint tables are isolated from operational semantics"]
-    G2["G2 · Endpoint invocation contract<br/>Type: interface correctness<br/>Documented state: intent maps to invocation, Async and Transport; intra-target Async disagreements observed"]
+    G2["G2 · Endpoint invocation contract<br/>Type: interface correctness<br/>Development state: four Async declaration groups remain open in the work-in-progress target"]
     G3["G3 · Async operation completion<br/>Type: lifecycle / sequencing<br/>Documented state: wait for async operation to reach terminal state before dependent resource action"]
     G4["G4 · Capability / extension gate<br/>Type: capability precondition<br/>Documented state: check api_extensions before invoking gated endpoint"]
     G5["G5 · Resource and project scope<br/>Type: scope constraint<br/>Documented state: resolve project query scope and server-/cluster-level exceptions before invocation"]
@@ -31,12 +32,15 @@ flowchart LR
     G3 -->|"for async WebSocket operations, operation metadata precedes session connection"| G6
     G8 -.->|"partition outputs provide evidence for module-level config assignment"| G7
 
-%% Intra-target Async disagreements (not adjudicated against an external API spec):
+%% Open Async declaration items in the stated work-in-progress target.
+%% These are development completion signals, not defects adjudicated against an external API authority.
 %% networks/SKILL.md says create, delete and update are async; its endpoint table marks them no.
 %% images/SKILL.md says export is async; its endpoint table marks GET /images/{fingerprint}/export no.
 %% storage/SKILL.md says pool creation is async; its endpoint table marks create pool no.
 %% instances/SKILL.md says every state-changing endpoint returns 202; its endpoint table marks
 %% PATCH /instances/{name} no; core/async-operations.md separately notes a synchronous config-PATCH exception.
+%% Resolution belongs to the target's development process. If resolved, update target records and any
+%% development-facing graph copy together as appropriate. OE has not changed the target.
 %%
 %% Endpoint inventory: 109 rows across seven modules (21 yes, 86 no, 2 maybe).
 %% Entropy estimates and ordering: indeterminate (no live task or server state).

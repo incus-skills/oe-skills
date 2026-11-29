@@ -17,8 +17,8 @@ The comparison is performed only after the Stage 2 observation was closed. It do
 | Position candidates | Stages, domains, document navigation | 109 endpoint invocation rows, async operation lifecycle, WebSocket session transitions |
 | Guard/constraint material | Cross-cutting operational gates distributed across process, discipline and verification documents | Interface, Async, Transport, extension, project/resource scope, module-dependency and generation constraints |
 | constrain | Applicable; five gates; graph complementary to target navigation | Applicable; eight gates; endpoint contract and operational constraints consolidated |
-| traverse | Inapplicable within this boundary; code-anchored position substrate absent | Indeterminate; endpoint/state positions are plausible, but equivalence to code regions is not established |
-| diagram | Inapplicable within this boundary; code-region nodes and code-constraint guards absent | Indeterminate; contract guards are present, but equivalence to code constraints and code-region nodes is not established |
+| traverse | Inapplicable within this boundary; code-anchored position substrate absent | API endpoint/state substitution inapplicable under current code-observation/code-production contract; not attempted |
+| diagram | Inapplicable within this boundary; code-region nodes and code-constraint guards absent | API endpoint/state substitution inapplicable under current code-region/code-constraint contract; not attempted |
 | Dynamic entropy / gradient | Indeterminate | Indeterminate |
 | OE topology / binding | Not produced | Not produced |
 
@@ -40,32 +40,32 @@ Stage 1 had document navigation but no candidate code regions or code constraint
 
 Stage 2 adds a different candidate substrate: API endpoint intents/invocations and explicit operation/session transitions, with Async, Transport, extension and scope fields that could function as guards. This substrate was absent from Stage 1.
 
-However, the Stage 2 endpoint tables are interface declarations, not the Incus server's implementation regions. The included Python scripts implement config parsing and generation, not the API endpoints. The existing traverse and diagram specifications do not explicitly equate endpoint declarations or API state transitions with code regions and code constraints.
+The current instrument specifications resolve whether that candidate qualifies. traverse describes position traversal as producing code and step 2a explicitly directs the operator to inspect code. diagram requires every node to correspond to a code region and every guard to a code constraint; its phantom-node pitfall reinforces that referent. Neither specification defines a terrain-neutral bounded-state unit that can replace code regions. The endpoint tables are interface declarations, not the Incus server's implementation regions. The included Python scripts are code regions, but implement config parsing/generation rather than the API endpoints.
 
-Accordingly, Stage 2 leaves traverse and diagram **indeterminate**, not applicable. This neither confirms nor rejects the endpoint-as-position hypothesis. It prevents the stronger claim that the position model is already shown to be source-code-specific across all non-code terrains.
+Accordingly, treating API endpoint declarations and operation/session states as substitutes for code positions/guards is **inapplicable under the current specifications**. Neither traverse nor diagram was attempted. A separate task focused on the included Python scripts is outside this API-surface comparison. A terrain-neutral position model remains a possible future instrument-design change, not an existing specification interpretation.
 
 ### 3. The observed boundary
 
 The two observations support the following bounded statement:
 
-> constrain produced meaningful, target-grounded constraint observations in both a documentation-only subtree and an API-interface/module-contract corpus. The code-anchored position requirements of traverse and diagram were absent in the first target. The second target supplies a plausible endpoint/state position substrate, but its equivalence to code regions and code constraints remains indeterminate under the current instrument specifications.
+> constrain produced meaningful, target-grounded constraint observations in both a documentation-only subtree and an API-interface/module-contract corpus. The current traverse and diagram specifications are code-anchored: the first target lacked code regions, while the second target's API endpoint declarations and operation states are not server implementation code regions or code constraints. The API-surface position substitution is therefore inapplicable under the current specifications.
 
-This is narrower than "the relational framework is terrain-agnostic" and more precise than "all non-source-code targets are outside the position model."
+This is narrower than "the relational framework is terrain-agnostic." It describes the current instrument contracts and these two bounded targets; it does not establish that a generalized position model could not be designed.
 
-## Unresolved questions
+## Development feedback and separate instrument-design question
 
-1. Can API endpoint declarations and operation/session states be treated as positions without changing traverse's code-observation and code-production contract?
-2. Can endpoint contract fields (Async, Transport, capability and scope) serve as diagram guards while preserving the requirement that every node maps to a code region and every guard to a code constraint?
-3. Would resolving either question require an instrument specification change, a different target boundary including an executable API specification or server implementation, or neither?
+The incus-skills target is a work in progress. The four Async declaration groups recorded in Stage 2 are therefore treated as open development items for the target author, not defects in a finished artifact. The constraint graph consolidates these alongside the other seven constraint areas and the config partition/generation provenance chain. It has a dual role: an OE observation artifact and a useful development aid. Resolution belongs to the target's own development process; OE has not modified the target.
 
-These questions are not answered by the current two observations. Any further test must pin its own target and preserve the existing records.
+The current observations also illustrate a distinction between upstream content completeness and functional expression under OE's invariants. A target may be considered complete under its upstream project's criteria while its constraints, positions, convergence evidence, cascade detection or position sensitivity are not yet represented in forms the current OE instruments can read. Structural re-expression may therefore be needed for OE use without implying that the upstream content is defective or that its own completion criteria are invalid. This is a development hypothesis illustrated by these bounded cases, not a universal rule that every upstream skill tree must be rewritten.
+
+A separate instrument-design question remains open: whether OE should deliberately generalize the position model from code regions/code constraints to terrain-specific bounded state units and their constraint structures. That would be an explicit specification change, not an interpretation of the current traverse/diagram text. No such change is made by this comparison.
 
 ## What is not established
 
 - No terrain-agnostic applicability claim.
 - No general claim that API endpoints are code regions.
 - No general claim that API contracts are code constraints.
-- No traverse or diagram operation was performed on Stage 2.
+- No traverse or diagram operation was performed on Stage 2; the API-position substitution was assessed as inapplicable under the current specifications.
 - No OE topology was produced for either target.
 - No binding was performed.
 - Neither target repository was modified.
