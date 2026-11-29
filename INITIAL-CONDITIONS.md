@@ -68,3 +68,14 @@ The experiment preserves discoveries about policy inadequacy, productive tension
 The conditionality principle (skill-dissolution monitoring) was intended to be within the scope of Rule 7, but it is absent from the pinned `POLICY.md` text (blob `d455ad47065bc0d535bdc490aec701a977a7831b`). This is a property of the policy baseline, not a finding against `traverse` or any individual skill. The Rule 7 uncertainty recorded in the first audit is therefore an expected consequence of the policy source being thinner than the intended design; it is not an auditor error. Subsequent auditors must not report the absence as a new skill-level defect or invent a compliance test for text that is not present in the policy. Preserve the distinction between the intended principle and the actual pinned policy until a separate policy-level revision is authorised.
 
 This finding does not add a numbered provision and does not change the 13-provision audit basis. It is recorded as a baseline policy gap for review after pass 2.
+
+
+## Rule 4 adequacy review — no amendment
+
+Rule 4 was reviewed for policy adequacy after the first two audit passes. Its outcome-statement form is retained:
+
+> Every persisted output must be re-derivable by a new agent with no conversation context.
+
+The finding is that Rule 4 is adequate as written. The operational gap is in the audit method, not the normative property. The bounded, output-relative reconstruction trial and its anti-interpretation qualifications are defined in `agents/policy-auditor.md` under "Bounded reconstruction trial (Rule 4)".
+
+No policy amendment or skill revision is triggered by this adequacy review. The existing **Uncertain** findings for `reconstruct` and `constrain` remain unchanged until the trial is applied to their persisted outputs. Defining the method does not itself resolve those findings.
