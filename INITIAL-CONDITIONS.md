@@ -79,3 +79,44 @@ Rule 4 was reviewed for policy adequacy after the first two audit passes. Its ou
 The finding is that Rule 4 is adequate as written. The operational gap is in the audit method, not the normative property. The bounded, output-relative reconstruction trial and its anti-interpretation qualifications are defined in `agents/policy-auditor.md` under "Bounded reconstruction trial (Rule 4)".
 
 No policy amendment or skill revision is triggered by this adequacy review. The existing **Uncertain** findings for `reconstruct` and `constrain` remain unchanged until the trial is applied to their persisted outputs. Defining the method does not itself resolve those findings.
+
+## Policy adequacy review — closed
+
+The adequacy review examined Rules 3/10, 4, 5, 6, and 7. Its outcome is not a claim that the policy is universally adequate or finished. The finding is that **the policy is stable enough to serve as the basis for operational work without being reopened by each audit**.
+
+| Question | Outcome | Where the gap was |
+|---|---|---|
+| Rule 5 — evidence ownership | Amended: distributed component ownership, explicit join, and completeness verification by `traverse`. | Policy + topology |
+| Rule 6 — cascade detection | Amended: detection by `traverse`, re-evaluation by `constrain`, and agent escalation if the constraint landscape is unchanged. Cascade state is persisted in the diagram. | Policy + topology + Gates table |
+| Rule 4 — reconstructability | No amendment. A bounded, output-relative reconstruction trial and anti-interpretations were added to the auditor method. | Audit method |
+| Rules 3/10 — position sensitivity and invariance | No amendment. Input position and observer position are distinct roles testing different objects on different axes; separate tests and anti-interpretations were added to the auditor method. | Audit method |
+| Rule 7 — conditionality | No amendment or new provision. Conditionality remains design context, not an operative requirement. Dissolution mechanics are deferred to the future `extend-skills` specification. | Instrument specification (future) |
+
+Rules 5 and 6 required governance-level clarification: ownership and escalation authority. Rules 4 and 3/10 required operational audit methods; Rule 7's authority boundary was retained, with dissolution operation deferred to its instrument specification. These outcomes do not establish that every provision is universally adequate.
+
+No further policy amendment, new provision, or compliance test follows from the Rule 7 conditionality finding. The existing policy-level finding above remains in force: auditors must not treat the absence of conditionality from Rule 7 as a skill-level violation.
+
+### Bounded internal-completion pass
+
+The next internal-completion pass is limited to the following five reassessment units. This is the complete scope; no additional findings or re-audits of prior Pass or Fluid classifications are triggered.
+
+| Existing finding | Reassessment |
+|---|---|
+| `reconstruct` — Rule 4 | Apply the bounded reconstruction trial |
+| `constrain` — Rule 4 | Apply the bounded reconstruction trial |
+| `traverse` — Rules 3/10 | Apply the separate input-position and observer-position tests |
+| `diagram` — Rules 3/10 | Apply the separate input-position and observer-position tests |
+| `constrain` — Rules 3/10 | Apply the separate input-position and observer-position tests |
+
+The pass is complete when all five units have a recorded transition (changed or unchanged), supported by evidence and a reason. A newly surfaced issue is recorded as an observation only; it is not investigated, classified, or acted upon within this pass. Classification outcome and action remain separate decisions.
+
+### External-application entry condition
+
+External application may begin only when both conditions are true:
+
+> **Internal completion pass complete; Rosetta stone and ε calibration prerequisites established.**
+
+This is a conjunction: internal completion, the Rosetta stone, and ε calibration must all be established. Neither prerequisite alone is sufficient.
+
+The Calendar dimension remains a separate topology-completion question. The `extend-skills` dissolution specification remains deferred until an operational need arises. Neither is folded into this external-application entry gate.
+
