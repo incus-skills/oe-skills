@@ -1,3 +1,5 @@
+flowchart LR
+
 %% Stage 1 external-application observation: constrain
 %% Target: incus-skills/android-mainline-port
 %% Branch: translation/english-reconstruction
@@ -12,20 +14,17 @@
 %% in any live project is unknown. Entropy estimates are indeterminate.
 %% No entropy ranking or gradient intersection is asserted.
 
-flowchart LR
-    G1["G1 · User confirmation / authorisation<br/>Type: authorisation<br/>Documented state: required before device-affecting decisions<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
+    G1["G1 · User confirmation / authorisation<br/>Type: authorisation<br/>Documented state: user confirmation required before device access; backup scope follows confirmed decision<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
     G2["G2 · Verified backup and recovery<br/>Type: safety / reversibility<br/>Documented state: required before persistent writes<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
     G3["G3 · Debug channel and recovery before risky experiments<br/>Type: access / safety<br/>Documented state: required before peripheral-register access and experiments<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
     G4["G4 · One real-device peripheral test at a time<br/>Type: concurrency / isolation<br/>Documented state: mandatory for real-device testing; offline preparation may parallelise<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
-    G5["G5 · Real-device result and cold-boot acceptance<br/>Type: verification / completion<br/>Documented state: required for relevant completion claims<br/>Live evidence: not supplied by this document package<br/>Entropy: indeterminate"]
+    G5["G5 · Evidence-based completion<br/>Type: verification / completion<br/>Documented state: real-device results required; cold-boot and clean-install evidence at relevant completion boundaries<br/>Live evidence: not supplied by this document package<br/>Entropy: indeterminate"]
 
     G1 -->|"confirmed scope bounds backup"| G2
     G2 -->|"Stage 2 evidence and recovery precede first-boot work"| G3
     G3 -->|"established channel enables controlled device tests"| G4
-    G4 -->|"isolated peripheral results feed acceptance"| G5
+    G4 -.->|"peripheral results provide evidence for relevant completion claims"| G5
 
-    classDef gate fill:#eef3f8,stroke:#526579,color:#17212b
-    class G1,G2,G3,G4,G5 gate
 
 %% Sources (all within the pinned translation/en/ subtree):
 %% G1: SKILL.md; references/process.md Stage 0; references/discipline.md

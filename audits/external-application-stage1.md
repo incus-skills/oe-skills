@@ -178,3 +178,49 @@ The next instrument operation is not implied by this completion. Any later `trav
 ## Continuation entry
 
 The baseline and bounded `constrain` observation are complete. Preserve the target pin and the explicit indeterminacy of entropy estimates and gradient intersection. Do not treat this graph as an OE topology or as authority to run `traverse` or `diagram`; each would require its own bounded assessment. `bind-terrain` remains absent and deferred.
+
+
+## Diagram-policy correction — Stage 1 constraint graph
+
+**Policy applied:** `diagram-policy/POLICY.md` revision 2.2 (blob `29d23a136cc238362bd0951d33917c4b3f7a11fd`); compatible skill `diagram-policy/SKILL.md` (blob `5c1bb4516c5c02997dc13545bf6b36aadc9fcde1`, declares policy revision 2.2). The policy's syntax and semantic checks are treated separately.
+
+### Independent intended-structure reference
+
+- **Reference ID:** `STAGE1-CONSTRAIN-GRAPH-REF-01`
+- **Concern:** the five cross-cutting gates identified by the bounded `constrain` observation, including their documented dependencies and evidence relationship.
+- **Authoritative source boundary:** `incus-skills/android-mainline-port`, subtree `translation/en/`, pinned commit `592b3e7412e175835c67ed6d2c13bddaaa9f2313`.
+- **Status:** Draft. The source documents establish the individual constraints and several ordering/evidence relations, but do not themselves declare a unified five-node graph. The reference therefore records the smallest synthesis supported by those sources; it is not an approved target specification.
+- **Capture date:** 2026-11-29.
+- **Provenance:** reconstructed from the pinned target documents below, independently of the Mermaid graph under review.
+
+| ID | Required node and role | Authoritative support |
+|---|---|---|
+| G1 | User confirmation / authorisation: user decisions are confirmed before device access; the backup scope follows the confirmed decision. | `translation/en/SKILL.md`, Stage 0; `references/process.md`, Stage 0 |
+| G2 | Verified backup and recovery: backup hashes match and a recovery image is available before subsequent persistent writes. | `references/process.md`, Stage 2 |
+| G3 | Debugging channel and recovery before risky experiments: establish the host-accessible channel and automatic recovery before peripheral-register access or risky experiments. | `translation/en/SKILL.md`, costly sequencing mistake 2; `references/process.md`, Stage 3 |
+| G4 | Serial real-device peripheral testing: offline preparation may run in parallel, but real-device peripheral tests are limited to one peripheral at a time. | `translation/en/SKILL.md`, working discipline rule 7; `references/process.md`, parallelism principles and Stage 6 |
+| G5 | Evidence-based completion: lower-layer/offline signals do not establish usability; use real-device results and cold-boot/clean-install evidence at the relevant completion boundaries. | `references/verification.md`, status levels and test methods; `references/process.md`, Stages 5–7; `experience/testing-and-process.md` |
+
+Required relationships:
+
+| From → to | Relationship type | Required meaning | Source support |
+|---|---|---|---|
+| G1 → G2 | Flow/dependency | Confirmed user scope bounds the backup operation. | Stage 0 confirmation precedes device access; Stage 2 backup is explicitly limited to confirmed scope. |
+| G2 → G3 | Flow/dependency | Stage 2 evidence and recovery preparation precede and support first-boot work. | Stage 2 obtains ground truth and recovery capability; Stage 3 values must come from Stage 2 evidence. |
+| G3 → G4 | Flow/dependency | The debugging channel must be established before peripheral-register experiments; real-device peripheral tests remain serial. | Stage 3 prohibits peripheral-register access before channel establishment; Stage 6 specifies one-peripheral-at-a-time real-device testing. |
+| G4 -.→ G5 | Directional evidence relation | Results from an isolated peripheral test contribute evidence to the relevant completion assessment; this is not a claim that all cold-boot acceptance occurs after Stage 6. | Stage 6 requires real-device results and cold-boot regression; verification defines evidence levels and cold-boot acceptance. |
+
+**Other constraints:** no decision node, cycle, terminal state, or named subgraph boundary is required by these sources for this concern. Gate satisfaction in a live project remains unknown. Entropy estimates and gradient intersection remain indeterminate.
+
+**Interpretive limit:** G5 aggregates evidence-based completion criteria that occur at more than one process stage. In particular, Stage 5 includes cold-boot acceptance before Stage 6 peripheral adaptation. The G4-to-G5 connection is therefore directional evidence, not a chronological transition. The reference remains Draft because the five-gate consolidation and its grouping are analytical synthesis rather than an explicit graph in the target.
+
+### Correction and validation record
+
+- **Discrepancy — syntax:** the previous source placed provenance comments before the Mermaid diagram declaration. The declaration is moved to the first line.
+- **Discrepancy — styling:** the previous `classDef gate` applied identical aesthetic styling to all nodes. It is removed under policy rule 8; no semantic state was encoded by that styling.
+- **Discrepancy — G1 wording:** the node is aligned with the target's explicit Stage 0 boundary: confirmation precedes device access, not merely device-affecting decisions.
+- **Discrepancy — G4/G5 edge:** the edge is changed from a flow arrow to a directional observational edge, because peripheral results provide evidence for relevant completion claims rather than defining the chronology of every cold-boot acceptance event.
+- **Preserved:** all five gate IDs, the G1→G2, G2→G3, and G3→G4 dependency relationships, all five gate categories, and the explicit indeterminacy of live satisfaction, entropy, and gradient intersection.
+- **Syntax validation:** not yet performed with a Mermaid parser or renderer. No Mermaid parser/CLI is installed in the available working environment. GitHub rendering check remains pending.
+- **Semantic validation:** provisional comparison completed against Draft reference `STAGE1-CONSTRAIN-GRAPH-REF-01`; the required nodes and relationships above are represented. No independent live-project validation is claimed.
+- **Operation boundary:** this is correction and documentation of the `constrain` working artifact. It is not an OE `diagram` operation, does not construct OE topology, and does not modify the target repository.
