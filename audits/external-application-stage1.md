@@ -115,41 +115,66 @@ These questions remain open. They are not findings and must not be answered from
 | Target's declared organisation | Observed | Not an OE topology |
 | Target navigation and references | Partially reconstructed | Only explicitly declared relations so far |
 | Relationships beyond declared navigation | Not assessed | Open observation |
+| `constrain` | Applied; bounded observation complete | Five cross-cutting gates recorded in `audits/stage1-constraint.mmd`; entropy estimates and gradient intersection indeterminate |
+| Constraint graph vs target navigation | Complementary | Target documents state the individual rules, but do not present the five cross-cutting gates as one unified dependency graph |
 | `bind-terrain` | Absent and deferred | No specification exists in the current operational tree; its possible future role is to formalise a recurrent re-binding operation. Its absence does not block use of existing instruments. |
 | `tension` | Not attempted | Deferred; no assumption about its specification or preconditions |
 | OE topology construction | Not attempted | No topology has been constructed |
 | Binding | Not attempted | No binding has been performed |
-| External application | Not commenced | Baseline preparation is not application |
+| External application | Commenced | The first instrument operation, `constrain`, has been completed within the pinned target boundary |
 
-## Next bounded step
+## Completed `constrain` observation
 
-The next operation is a bounded `constrain` observation against the pinned 22-file target:
+The bounded `constrain` operation is complete for this target and revision. Its durable working graph is `audits/stage1-constraint.mmd`.
 
-1. Read the authoritative `skills/constrain/SKILL.md` and preserve its own procedure and vocabulary.
-2. Check its stated use conditions against the target baseline. The skill has no separate preconditions section; its stated scope is identifying the constraint graph for a current task region and producing a directional signal for `traverse`.
-3. Enumerate only constraints grounded in the target documents. Preserve the distinction between explicit gates/dependencies and interpretive correspondences.
-4. For each candidate constraint, record its source, state, type, and whether an entropy estimate is actually supported. Do not invent a scale or force `entropy` or `gradient` to mean something they do not naturally mean in this target context.
-5. Assess whether the resulting constraint view is redundant with the target's own navigation or complementary to it by surfacing cross-cutting constraints or dependencies not made explicit there.
-6. Record applicability, inapplicability (naming the absent structural precondition), or indeterminacy (naming the evidence gap). Keep any unsupported required output indeterminate. Do not construct an OE topology or proceed to `traverse` or `diagram` in this bounded observation.
+### Five cross-cutting gates observed
 
-The target baseline is complete; external application has not yet commenced. The `constrain` observation is the first external-application operation. `bind-terrain` is absent from the current operational tree and deferred; it is not a precondition for this observation. Its possible future role is to formalise a recurrent re-binding operation if repeated observations warrant it. No such recurrence has yet been established.
+1. **User confirmation / authorisation.** Decisions requiring user input are confirmed before device-affecting work; backup scope is explicitly limited by the confirmed decision.
+2. **Verified backup and recovery.** Backup hashes must match and a recovery image/procedure must be available before subsequent persistent writes.
+3. **Debugging channel and recovery before risky experiments.** The process requires a working host-accessible shell/debug channel and automatic recovery before peripheral-register access or risky experiments.
+4. **Serial real-device peripheral testing.** Offline preparation may proceed in parallel, but real-device peripheral testing is limited to one peripheral at a time.
+5. **Evidence-based completion and cold-boot acceptance.** Lower-layer signals and offline checks do not establish usability; real-device results and cold-boot/clean-install evidence are required at the relevant completion boundaries.
 
-The current `oe-skills` operational baseline contains 26 core instruments. `bind-terrain` and `tension` are absent from that tree and remain deferred; do not infer either specification from references to its name. Their absence is not evidence that the target is inapplicable to existing instruments.
+The target's own navigation already declares its stages, ordering, and several of these rules. The constraint graph is therefore **complementary, not wholly novel**: it consolidates cross-cutting gates and their dependency relations into one view that is distributed across the entrypoint, process, discipline, verification, and experience documents. It does not replace or duplicate the target's stage navigation.
+
+### Required outputs that remain indeterminate
+
+- **Entropy estimates:** indeterminate for all five gates. The pinned subtree is a normative skill package, not a live project/task state. It contains no current device state, active task progress, or evidence from which remaining freedom/readiness can be estimated.
+- **Entropy ordering / tightest gate:** indeterminate. No defensible ascending ranking can be produced from the available target material.
+- **Gradient intersection:** indeterminate. There is no observed live traversal state or measured gradient to intersect with a tightest pending gate.
+- **Unsatisfiable gates:** none identified. This means no gate is evidenced as entropy-zero; it does not mean every gate is satisfiable in a live project.
+- **Current satisfaction of the five gates:** unknown. The target documents prescribe the gates but do not report the state of a particular live porting project.
+
+No entropy scale has been invented, and no entropy or gradient terminology has been stretched to force a value from this document-only target. The graph records the documented dependency structure, not a live execution plan or an OE topology.
+
+### Applicability result
+
+`constrain` is **applicable** to this target as a way to extract and consolidate explicit cross-cutting constraints. Its procedure can enumerate gates, states-as-documented, types, and dependency relations. Its ranking and gradient outputs are **indeterminate** because their required live-state evidence is absent. This is not target inapplicability: the relevant structural material exists, while the evidence needed for dynamic estimates does not.
+
+### Boundary retained
+
+- `constraint.mmd` is the `constrain` instrument's own working output, stored in this repository as an observation artifact.
+- `SKILLS-TOPOLOGY.md` was not modified; Rule 7 reserves that change for `extend-skills`.
+- No `diagram` output or OE topological representation of the target was produced.
+- `traverse` was not run; the gradient signal it would consume is indeterminate.
+- The target repository was not modified.
+
+The next instrument operation is not implied by this completion. Any later `traverse` or `diagram` operation requires its own bounded assessment.
 
 ## `bind-terrain` status
 
-`bind-terrain` has no current operational specification and has not been exercised as an instrument. Treat it as a possible future meta-instrument for formalising re-binding only if a recurrent operation is observed across targets. The first external-application observation is not a test of an already-defined `bind-terrain` instrument, and no instrument should be constructed from this single target result.
+`bind-terrain` has no current operational specification and has not been exercised as an instrument. Treat it as a possible future meta-instrument for formalising re-binding only if a recurrent operation is observed across targets. This single observation does not establish recurrence and does not justify constructing it.
 
 ## What this record does not establish
 
-- No OE instrument has been applied to the target.
+- No `traverse` or `diagram` operation has been performed.
+- No OE topology has been constructed for the target.
+- `SKILLS-TOPOLOGY.md` has not been modified.
 - `bind-terrain` is absent and deferred; no binding operation has been performed.
 - No `tension` operation has been attempted.
-- No OE topology has been constructed for the target.
-- No relationship beyond the target's declared organisation has been established.
-- No external application has commenced.
 - No terrain-agnostic applicability or general transfer has been demonstrated.
+- The constraint graph does not establish the live satisfaction state of any gate in a particular porting project.
 
 ## Continuation entry
 
-Resume by reading this record and confirming the pinned target boundary. Read `skills/constrain/SKILL.md` on its own terms, then assess its stated scope and required outputs against the 22-file baseline. Keep entropy ranking and gradient intersection indeterminate unless the target evidence supports them. Explicitly assess redundancy versus complementarity with the target's own navigation. `bind-terrain` is absent and deferred, not a blocker. Do not construct an OE topology or proceed to another instrument.
+The baseline and bounded `constrain` observation are complete. Preserve the target pin and the explicit indeterminacy of entropy estimates and gradient intersection. Do not treat this graph as an OE topology or as authority to run `traverse` or `diagram`; each would require its own bounded assessment. `bind-terrain` remains absent and deferred.

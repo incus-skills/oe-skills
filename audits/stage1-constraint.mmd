@@ -1,0 +1,49 @@
+%% Stage 1 external-application observation: constrain
+%% Target: incus-skills/android-mainline-port
+%% Branch: translation/english-reconstruction
+%% Commit: 592b3e7412e175835c67ed6d2c13bddaaa9f2313
+%% Subtree: translation/en/ (tree ec1ab0b8db21735d4905825872ac32dea2f5be11)
+%% Instrument: oe-skills/skills/constrain/SKILL.md
+%% Instrument revision: blob 316c12ad72d2bdb1bc1ccb3965ab51f8b6f9c0a5
+%%
+%% This is constrain's working constraint graph, not an OE diagram
+%% or a replacement for the target's declared stage/navigation structure.
+%% Node states describe what the target documents prescribe; satisfaction
+%% in any live project is unknown. Entropy estimates are indeterminate.
+%% No entropy ranking or gradient intersection is asserted.
+
+flowchart LR
+    G1["G1 · User confirmation / authorisation<br/>Type: authorisation<br/>Documented state: required before device-affecting decisions<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
+    G2["G2 · Verified backup and recovery<br/>Type: safety / reversibility<br/>Documented state: required before persistent writes<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
+    G3["G3 · Debug channel and recovery before risky experiments<br/>Type: access / safety<br/>Documented state: required before peripheral-register access and experiments<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
+    G4["G4 · One real-device peripheral test at a time<br/>Type: concurrency / isolation<br/>Documented state: mandatory for real-device testing; offline preparation may parallelise<br/>Live satisfaction: unknown<br/>Entropy: indeterminate"]
+    G5["G5 · Real-device result and cold-boot acceptance<br/>Type: verification / completion<br/>Documented state: required for relevant completion claims<br/>Live evidence: not supplied by this document package<br/>Entropy: indeterminate"]
+
+    G1 -->|"confirmed scope bounds backup"| G2
+    G2 -->|"Stage 2 evidence and recovery precede first-boot work"| G3
+    G3 -->|"established channel enables controlled device tests"| G4
+    G4 -->|"isolated peripheral results feed acceptance"| G5
+
+    classDef gate fill:#eef3f8,stroke:#526579,color:#17212b
+    class G1,G2,G3,G4,G5 gate
+
+%% Sources (all within the pinned translation/en/ subtree):
+%% G1: SKILL.md; references/process.md Stage 0; references/discipline.md
+%% G2: references/process.md Stage 2; SKILL.md Working discipline rule 6
+%% G3: references/process.md Stage 3; SKILL.md costly sequencing mistake 2;
+%%     experience/usb-and-storage.md "With a Single Type-C Port..."
+%% G4: references/process.md parallelism principles and Stage 6;
+%%     SKILL.md Working discipline rules 7 and 10
+%% G5: references/verification.md; references/process.md Stages 4-7;
+%%     experience/testing-and-process.md
+%%
+%% Relationship to target navigation:
+%% The target already states the individual rules and stage sequence.
+%% This graph is complementary because it consolidates cross-cutting gates
+%% distributed across those documents into a single dependency view.
+%%
+%% Dynamic outputs:
+%% Entropy estimates for G1-G5: indeterminate (no live task/project state).
+%% Tightest gate / entropy ordering: indeterminate.
+%% Gradient intersection: indeterminate (no live traversal gradient).
+%% Unsatisfiable gates: none identified; no gate is evidenced as entropy 0.
