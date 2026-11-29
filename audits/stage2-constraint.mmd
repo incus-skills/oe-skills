@@ -1,0 +1,44 @@
+flowchart LR
+
+%% Stage 2 external-application observation: constrain
+%% Target: incus-skills/incus-skills
+%% Branch: master
+%% Commit: e9384162632acad6a6472ee06000b12d17de98a9
+%% Commit tree: da362881275ccbdad8f71a857786c31a63f94b27
+%% Bounded target: 26-file API-interface and module-contract corpus
+%% Instrument: oe-skills/skills/constrain/SKILL.md
+%% Instrument revision: blob c2b53182a222c757785dfac72fadae022da5224b
+%%
+%% This is constrain's working constraint graph, not an OE topology.
+%% It consolidates constraints declared across the bounded target files.
+%% Live satisfaction is unknown; entropy and gradient outputs are indeterminate.
+
+    G1["G1 · Interface separation<br/>Type: structural boundary<br/>Documented state: interface pointer and per-module endpoint tables are isolated from operational semantics"]
+    G2["G2 · Endpoint invocation contract<br/>Type: interface correctness<br/>Documented state: intent maps to invocation, Async and Transport; intra-target Async disagreements observed"]
+    G3["G3 · Async operation completion<br/>Type: lifecycle / sequencing<br/>Documented state: wait for async operation to reach terminal state before dependent resource action"]
+    G4["G4 · Capability / extension gate<br/>Type: capability precondition<br/>Documented state: check api_extensions before invoking gated endpoint"]
+    G5["G5 · Resource and project scope<br/>Type: scope constraint<br/>Documented state: resolve project query scope and server-/cluster-level exceptions before invocation"]
+    G6["G6 · WebSocket session handling<br/>Type: transport / session lifecycle<br/>Documented state: acquire tokens, establish required channels, handle session lifetime and closure"]
+    G7["G7 · Module selection and shared dependencies<br/>Type: composition / dependency<br/>Documented state: load core first; select resource modules by task; cross-module references preserve shared semantics"]
+    G8["G8 · Config partition and generation provenance<br/>Type: generation / provenance<br/>Documented state: parse, normalize, partition, triage, emit; pin upstream source and generated version"]
+
+    G1 -->|"interface pointer identifies the per-module invocation tables"| G2
+    G7 -->|"core and the selected resource module are loaded before using their endpoint contracts"| G2
+    G4 -->|"required capability is checked before a gated endpoint is invoked"| G2
+    G5 -->|"resource scope is resolved when constructing the endpoint invocation"| G2
+    G2 -->|"Async=yes requires operation completion before dependent resource action"| G3
+    G2 -->|"Transport=ws selects the WebSocket session procedure"| G6
+    G3 -->|"for async WebSocket operations, operation metadata precedes session connection"| G6
+    G8 -.->|"partition outputs provide evidence for module-level config assignment"| G7
+
+%% Intra-target Async disagreements (not adjudicated against an external API spec):
+%% networks/SKILL.md says create, delete and update are async; its endpoint table marks them no.
+%% images/SKILL.md says export is async; its endpoint table marks GET /images/{fingerprint}/export no.
+%% storage/SKILL.md says pool creation is async; its endpoint table marks create pool no.
+%% instances/SKILL.md says every state-changing endpoint returns 202; its endpoint table marks
+%% PATCH /instances/{name} no; core/async-operations.md separately notes a synchronous config-PATCH exception.
+%%
+%% Endpoint inventory: 109 rows across seven modules (21 yes, 86 no, 2 maybe).
+%% Entropy estimates and ordering: indeterminate (no live task or server state).
+%% Tightest gate: indeterminate. Gradient intersection: indeterminate.
+%% Live satisfaction of all gates: unknown. No entropy-zero gate identified.
