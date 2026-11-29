@@ -4,7 +4,7 @@
 
 This record preserves the bounded baseline and current execution position for the first external-application target. It is a continuation artifact, not an application report.
 
-**Current state:** target baseline inventory is complete for the pinned subtree. No OE instrument has been applied to the target. No OE topology has been constructed for it. No binding has been attempted. External application has not commenced.
+**Current state:** target baseline inventory is complete for the pinned subtree, and the bounded `constrain` observation is complete. Five cross-cutting gates are recorded in `audits/stage1-constraint.mmd`; entropy estimates and gradient intersection remain indeterminate. No OE topology has been constructed, no binding has been performed, and neither `traverse` nor `diagram` has been run.
 
 The external-application gate is cleared, not obligatory. Clearing the gate is permission to enter another terrain; it is not evidence that an application has begun.
 
