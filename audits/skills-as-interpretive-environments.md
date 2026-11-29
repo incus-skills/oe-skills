@@ -325,3 +325,114 @@ The current development position is:
 6. The Stage 1 position-model status correction previously identified remains a separate pending update to `audits/external-application-stage1.md`; it is not performed by this record.
 
 Subsequent sessions should read this record together with `INITIAL-CONDITIONS.md`, the Stage 1 and Stage 2 observation records, the cross-target comparison, and `audits/external-application-binding.md`. Preserve the distinction between committed OE foundations, provisional design interpretation, reported observations, hypotheses, and proposed future work.
+
+
+## 12. Recursive traversal and the MFHIS correspondence — subsequent development
+
+### Status
+
+**Status:** Provisional structural homology and process-design observation. This is an interpretive extension of the development basis, not an assertion that a skills tree implements MFHIS, not a new OE instrument, and not a mandatory traversal sequence.
+
+A subsequent investigation of skills-tree ingress and resource discovery identified a possible homology between skills-tree traversal and MFHIS recursive traversal. Both concern an agent moving through an information environment while maintaining constraints on what it may conclude, what distinctions and relationships it must preserve, and what it may leave unresolved at each stage.
+
+The correspondence is structural: traversal changes the agent's understanding as distinctions and relationships become visible. It is not a claim of identity between the systems or a direct transfer of MFHIS architecture into OE.
+
+### Three distinct epistemic states
+
+The adequacy discussion is sharpened by distinguishing:
+
+| State | What has been established |
+|---|---|
+| **Recognitional confidence** | Prior knowledge makes the task appear understood. |
+| **Collection-grounded understanding** | Relevant information has been discovered and interpreted through the supplied skills collection. |
+| **Task-grounded adequacy** | The acquired information sufficiently addresses the task's actual requirements. |
+
+These states are not interchangeable. Collection-grounded understanding does not automatically establish task-grounded adequacy: an agent may have consulted an entrypoint or module description while a necessary reference or dependency remains undiscovered.
+
+The specific failure is **premature adequacy through provenance substitution**: the agent substitutes what it already recognises from prior training or general knowledge for information it has not yet established through the instructed collection.
+
+A technically correct answer may still demonstrate domain competence without demonstrating collection-grounded adequacy.
+
+### Adequacy as a traversal decision
+
+The context-acquisition adequacy constraint applies to the traversal process itself. A declaration of adequacy should be assessed against three independent dimensions:
+
+`Adequacy = requirement coverage + provenance + interpretive sufficiency`
+
+- **Requirement coverage:** the task-relevant distinctions and constraints have been addressed.
+- **Provenance:** the information supporting those distinctions has actually been acquired from the relevant information environment, where collection-grounded use is part of the task.
+- **Interpretive sufficiency:** the acquired material explains or establishes the relevant constraint; merely finding a keyword, link, or endpoint is not enough.
+
+This is a conceptual expression, not a numerical formula or a claim that the three dimensions can currently be measured on a common scale.
+
+The corresponding stopping conditions remain distinct:
+
+- **Premature adequacy:** the agent declares readiness while a necessary task requirement remains unresolved and a relevant resource has not been discovered or interpreted.
+- **Grounded adequacy:** the agent declares readiness after acquiring and interpreting information sufficient for the task's requirements.
+- **Over-traversal:** the agent continues acquiring information after no outstanding requirement justifies further disclosure.
+
+An undiscovered resource does not automatically invalidate adequacy. Its relevance must be established in relation to the task's actual requirements. The agent is not required to read every file.
+
+### Provisional MFHIS correspondence
+
+The following mapping records the proposed homology for examination:
+
+| MFHIS traversal concern | Skills-tree traversal analogue |
+|---|---|
+| Observer position | Agent's initial knowledge and current active context |
+| Observation | Inspection of the entrypoint and available resources |
+| Distinction | Recognition of task requirements and information boundaries |
+| Relation | Discovery of relationships among entrypoints, references, and task requirements |
+| Gradient | Recognition of unresolved requirements and uncertainty |
+| Topology | Understanding the collection's resource structure and dependencies |
+| Pressure | Task constraints and the information requirements still outstanding |
+| Reconstruction | Reconstructing a task-grounded understanding sufficient for the bounded task |
+| Reorientation | Revising the traversal as newly discovered material changes the current understanding |
+
+This mapping is an interpretive aid. It does not establish one-to-one functional equivalence, and it must not be used to impose the MFHIS gait as a fixed linear pipeline on skills traversal. Skills-tree traversal may be recursive, branching, selective, and task-dependent. The MFHIS comparison is useful insofar as it draws attention to changing observer position, newly visible relations, unresolved gradients, and reconstruction—not because every traversal must instantiate each named stage in sequence.
+
+### Implications for audit and interface design
+
+The audit can examine more than whether the agent found a particular file or produced a correct answer. It can examine whether the agent maintained a defensible relationship among:
+
+1. prior knowledge;
+2. information actually acquired from the collection;
+3. task requirements believed to have been satisfied;
+4. relevant resources still undiscovered or uninterpreted;
+5. the basis on which the agent declared further traversal unnecessary.
+
+This makes the first adequacy declaration an observable event within traversal, rather than relying only on the final answer.
+
+Candidate observation fields:
+
+| Observation | What it can reveal |
+|---|---|
+| First adequacy declaration | When the agent first believes it can proceed |
+| Resources actually accessed before declaration | What collection material informed that decision |
+| Next relevant resource, if any | Whether a task-relevant resource remained undiscovered |
+| Evidence or distinction obtained from that resource | Whether it added a necessary constraint or changed the interpretation |
+| Revised adequacy judgement | Whether the agent revised its assessment after acquisition |
+| Further retrieval after grounded adequacy | Whether continued disclosure had an identifiable task contribution |
+
+The audit should distinguish premature adequacy, grounded adequacy, and over-traversal. It must not presume that every unvisited resource is necessary, nor infer that a correct answer proves collection-grounded adequacy.
+
+The interface implication is **epistemic boundary signalling**: prior knowledge may guide interpretation and resource discovery, but must not silently substitute for task-relevant information that the supplied environment makes available and the task requires. Interfaces may need to expose not only where additional information is located, but the condition or dependency that makes it relevant.
+
+### Evidence and limitations
+
+This section records a subsequent interpretive development arising from continued skills-tree ingress and traversal investigation. It does not upgrade the earlier Incus traversal report's evidential status: that report remains positive, self-reported, and prompt-confounded.
+
+The MFHIS correspondence is a proposed homology, not empirical validation that skills-tree traversal and MFHIS recursive traversal produce equivalent outcomes. No controlled comparison, cross-agent replication, or operational measurement of the mapping has yet been established.
+
+The three epistemic states and the adequacy decomposition are proposed analytical distinctions. Their usefulness and observability remain to be tested.
+
+### Continuation implications
+
+1. Preserve the three states—recognitional confidence, collection-grounded understanding, and task-grounded adequacy—as distinct in subsequent observations.
+2. Record the first adequacy declaration and its provenance, not only the final answer or final stopping point.
+3. Identify any next relevant resource by task-specific evidence; do not treat every unvisited file as a missed requirement.
+4. Test whether acquiring that resource adds a necessary distinction, constraint, or evidence basis and whether the agent revises its understanding.
+5. Observe over-traversal as the opposite failure, using outstanding task requirements rather than raw document count as the stopping reference.
+6. Examine the MFHIS correspondence as a structural hypothesis without importing MFHIS terminology or sequence as mandatory OE procedure.
+7. Keep the context-acquisition adequacy constraint distinct from the existing code-level `adequate` instrument.
+8. Do not amend policy, topology, instrument specifications, or skill-construction requirements on the basis of this correspondence alone.
