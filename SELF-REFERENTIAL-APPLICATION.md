@@ -38,7 +38,7 @@ The baseline inventory is 26 instruments. `bind-terrain` and `tension` are not p
 
 `bind-terrain` and `tension` are excluded because they are not in the 26-instrument baseline. `map-entropy` is included.
 
-**Ordering status: provisional traversal hypothesis.** The WFC ordering is not a verified dependency ordering. It may be falsified or challenged by audit evidence. Do not treat the order as a finding.
+**Ordering status: provisional traversal hypothesis.** The initial audit ordering is not a verified dependency ordering. It may be falsified or challenged by audit evidence. Do not treat the order as a finding.
 
 For each skill:
 
@@ -106,7 +106,7 @@ The auditor does not edit `SKILL.md`, `SKILLS-TOPOLOGY.md`, or `POLICY.md`. Comm
 
 ### Subsequent stages
 
-These stages follow the initial seven-pass audit. Their numbering is stage numbering, not a renumbering of the seven WFC audit passes.
+These stages follow the initial seven-pass audit sequence. Their numbering is stage numbering, not a renumbering of the seven audit passes.
 
 | Stage | Goal | Trigger |
 |---|---|---|
@@ -116,7 +116,7 @@ These stages follow the initial seven-pass audit. Their numbering is stage numbe
 | 5: External application | Apply the collection to a real codebase, not the collection itself | Session skills exercised |
 | 6: Generalization | Identify terrain-agnostic core and terrain-specific specialisations | External application has produced evidence |
 
-The external application may reveal the need for `bind-terrain` or `tension`; these are later additions, not retroactive members of the 26-instrument baseline.
+The external application may reveal the need to bring `bind-terrain` or `tension` into operational use; both are deliberately deferred from the 26-instrument baseline, not later additions.
 
 ## 2. Agent profiles and delegation
 
@@ -177,7 +177,7 @@ The auditor must not treat an ambiguous policy interpretation as a skill violati
 
 ## 3. Kanban
 
-One board per WFC audit pass. Create the board with only the skills assigned to that pass: pass 1 has **two cards**, not 26 or 28.
+One board per audit pass. Create the board with only the skills assigned to that pass: pass 1 has **two cards**, not 26 or 28.
 
 ### Columns
 
@@ -195,7 +195,7 @@ One board per WFC audit pass. Create the board with only the skills assigned to 
 
 ### Card fields
 
-Skill; WFC pass and order; status; audit count; per-provision results; Fluid basis and evidence; uncertainty; design exceptions; policy notes; adjacent skills; applicable-rule count (only after audit); adjacency count (from baseline topology); report reference and commit.
+Skill; Audit pass and order; status; audit count; per-provision results; Fluid basis and evidence; uncertainty; design exceptions; policy notes; adjacent skills; applicable-rule count (only after audit); adjacency count (from baseline topology); report reference and commit.
 
 ### Movement rules
 
@@ -211,12 +211,12 @@ Skill; WFC pass and order; status; audit count; per-provision results; Fluid bas
 
 ### Pass progression
 
-The initial WFC sequence is the seven-pass table above. Do not create a board with all skills in every pass. Later stages (Rosetta stone, calibration, session exercise, external application, generalization) are governed by their own triggers and are not substitute audit passes.
+The initial audit sequence is the seven-pass table above. Do not create a board with all skills in every pass. Later stages (Rosetta stone, calibration, session exercise, external application, generalization) are governed by their own triggers and are not substitute audit passes.
 
 ## 4. Session rhythm
 
 1. Read the current board, topology, policy revision, and prior evidence.
-2. Select the next skill using the provisional WFC order.
+2. Select the next skill using the provisional pass order.
 3. Dispatch the Policy Auditor.
 4. Record the report and classification without editing the target.
 5. Decide separately whether revision, re-attribution, deferral, or policy review is warranted.

@@ -7,7 +7,7 @@ license: MIT
 platforms: [linux, macos]
 metadata:
   hermes:
-    tags: [oe, operational-ecology, crystallization, commit, wfc, reference-point]
+    tags: [oe, operational-ecology, crystallization, commit, reference-point]
     related_skills: [gait, diagram, re-enter, widen]
 ---
 

@@ -50,7 +50,7 @@ The diagram is the primary documentation artifact. No separate documentation lay
 
 Session-scale skills (`gait`, `snapshot`, `widen`) must not produce task-level artifacts. Task-level skills must not produce session-level decisions.
 
-## 10. The WFC Heuristic Compliance
+## 10. The Projection Invariance Requirement
 
 No convergence before the projection is invariant under perturbation of the observer position.
 

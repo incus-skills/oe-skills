@@ -5,8 +5,9 @@
 - OE repository baseline: `558062ce6efa3e0cbbd5f67b6d37b2ed00565cd6` (master).
 - skills-development submodule baseline: `0fd055ed472fab763f8e137256d00e664997bb3d`, pinning OE commit `558062c`.
 - Instrument inventory: 26 core `SKILL.md` files.
-- Historical `ffda085` message count of 28 is not the baseline; `bind-terrain` and `tension` are later additions.
-- WFC allocation: 2 + 3 + 4 + 3 + 5 + 4 + 5 = 26.
+- The historical count of 28 at initial commit `ffda085` includes `bind-terrain` and `tension`; both are deliberately deferred from the current 26-instrument operational baseline until external application creates the condition for their entry.
+- Initial audit pass allocation: 2 + 3 + 4 + 3 + 5 + 4 + 5 = 26.
+- WFC was used as a shorthand label in early drafts and has been removed from current operational terminology; its operational content remains self-contained in Rule 10 and the constraint-ordering procedures. Earlier audit reports retain contemporaneous wording.
 
 ## Policy source status — baseline discrepancy
 

@@ -7,7 +7,7 @@ license: MIT
 platforms: [linux, macos]
 metadata:
   hermes:
-    tags: [oe, operational-ecology, constraint, wfc, entropy, gate]
+    tags: [oe, operational-ecology, constraint, entropy, gate]
     related_skills: [traverse, sort-constraints, diagram, perturb]
 ---
 
@@ -28,7 +28,7 @@ Identify the constraint graph for the current task region. Determine which const
 
 1. **Enumerate constraints.** Tests, migrations, type boundaries, performance thresholds, user requirements, structural dependencies. Each is a gate with name, state, type, entropy estimate.
 
-2. **Rank by entropy.** Ascending. The tightest constraint is closest to convergence. WFC heuristic: the cell with least remaining freedom is ready to be addressed.
+2. **Rank by entropy.** Ascending. The tightest constraint is closest to convergence. Address the element with least remaining freedom first.
 
 3. **Identify the gradient intersection.** Traversal begins at the intersection of the tightest pending gate and the steepest gradient.
 
