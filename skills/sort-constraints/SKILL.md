@@ -7,7 +7,7 @@ license: MIT
 platforms: [linux, macos]
 metadata:
   hermes:
-    tags: [oe, operational-ecology, triage, constraint-graph, wfc, entropy]
+    tags: [oe, operational-ecology, triage, constraint-graph, entropy]
     related_skills: [constrain, traverse, expose-gradient, diagram]
 ---
 
@@ -29,7 +29,7 @@ Sort the issue queue by position in the constraint graph. Not a state machine. N
 
 1. **Position each issue in the constraint graph.** Gate dependencies, entropy, gradient distance, convergence status.
 
-2. **Sort by WFC heuristic.** Primary: gate dependency. Secondary: entropy (ascending). Tertiary: gradient proximity. Quaternary: convergence status.
+2. **Sort by least remaining freedom.** Primary: gate dependency. Secondary: entropy (ascending). Tertiary: gradient proximity. Quaternary: convergence status.
 
 3. **Identify the traversal sequence.** Partial order, not total order. Not fixed. Not a plan.
 

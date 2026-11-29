@@ -12,10 +12,15 @@ to an operational ecology from which they arise:
    It is intended to be terrain-agnostic, but that transfer has not
    yet been demonstrated.
 
-2. **The instruments**: 28 provisional compressions of recurrent
+2. **The instruments**: provisional compressions of recurrent
    movements observed in the operational ecology of agent sessions
    on codebase terrains. They are terrain-specific and may be rebound
    or newly developed for other terrains.
+
+The historical count of 28 at commit `ffda085` includes `bind-terrain`
+and `tension`. Both are deliberately deferred from the current
+26-instrument operational baseline; they may enter after external
+application when a second terrain creates the need for re-binding.
 
 The operational ecology is not a third component contained in this
 repository. It is the field of actual activity from which movements
@@ -122,7 +127,7 @@ separable but coupled through the shared field.
 
 | Element | Status |
 |---|---|
-| 28 skills written | Converged (structure stable, content fluid) |
+| 28 skills written (historical; current operational baseline: 26) | Converged (structure stable, content fluid) |
 | SKILLS-TOPOLOGY.md | Converged (edges, gates, cycles, gradient) |
 | POLICY.md (13 numbered rules) | Converged (normative, testable) |
 | Corollary table (vs. Pocock) | Converged (the inversion is structural) |
