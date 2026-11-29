@@ -90,6 +90,7 @@ The finding is that Rule 4 is adequate as written. The operational gap is in the
 
 No policy amendment or skill revision is triggered by this adequacy review. The existing **Uncertain** findings for `reconstruct` and `constrain` remain unchanged until the trial is applied to their persisted outputs. Defining the method does not itself resolve those findings.
 
+
 ## Policy adequacy review — closed
 
 The adequacy review examined Rules 3/10, 4, 5, 6, and 7. Its outcome is not a claim that the policy is universally adequate or finished. The finding is that **the policy is stable enough to serve as the basis for operational work without being reopened by each audit**.
@@ -142,7 +143,7 @@ The bounded reassessment is recorded in `audits/internal-completion-reassessment
 - `constrain` — Rule 4: **Uncertain**, unchanged. The task-specific `constraint.mmd` output and ground truth needed for the trial were not available.
 - `traverse` — Rules 3/10: **Uncertain**, unchanged on both tests. No controlled input-position/output comparison or observer-position/projection-invariance comparison was available.
 - `diagram` — Rules 3/10: **Uncertain**, unchanged on both tests. No controlled input-position/output comparison was available; the convergence-projection role and observer-position comparison were not established.
-- `constrain` — Rule 3: **Uncertain**, unchanged. No controlled input-position/output comparison was available. Rule 10: **Not applicable** to the specified operation, which ranks constraints but does not propose or assign a convergence mark; “closest to convergence” is not a convergence proposal.
+- `constrain` — Rule 3: **Uncertain**, unchanged. No controlled input-position/output comparison was available. Rule 10: **Not applicable** to the specified operation, which ranks constraints but does not propose or assign a convergence mark; "closest to convergence" is not a convergence proposal.
 
 The Rule 4 trials were not represented as successfully executed: the method requires the actual persisted output, declared dependencies, and a ground-truth comparison, with conversation history and unstated context withheld. The required project outputs were absent from the supplied collection artifacts. The position tests likewise require controlled observations not present in the skill specifications or prior reports.
 
@@ -150,3 +151,32 @@ No new findings were investigated or classified, no prior Pass or Fluid findings
 
 **Stopping condition met:** each of the five in-scope reassessment units has a recorded outcome and reason. Internal completion is complete as a bounded reassessment; the remaining Uncertain classifications are preserved rather than forced to resolution.
 
+
+## External application — latest committed position
+
+**Repository head:** `6aacf757f6330158aeb46cda2f2dfcac5618278f` (`Record first criterion-level binding observation`).
+
+The following external-application records are committed:
+
+- `audits/external-application-stage1.md`: Stage 1 observation of the pinned 22-file `android-mainline-port/translation/en/` subtree.
+- `audits/external-application-stage2.md`: Stage 2 observation of the pinned 26-file Incus API-interface/module-contract corpus.
+- `audits/external-application-comparison.md`: bounded cross-target comparison.
+- `audits/external-application-binding.md`: first criterion-level binding matrix for the Stage 2 target, Rules 1–13.
+
+The binding matrix is one application to one pinned target, not validation of the method across multiple targets. `bind-terrain` remains a design basis, not a committed operational specification. No target repository was modified.
+
+### Pending Stage 1 correction
+
+The Stage 1 record currently classifies the position model as **Inapplicable**. A later criterion-level review identified that the staged process (0–8) is a candidate expression of position/process structure, but correspondence to an operational state/current execution position was not established because no live operational state was available. Under the binding distinction, this should be **Unresolved**, not Inapplicable.
+
+This is a narrow status-and-rationale correction to `audits/external-application-stage1.md`, not a new assessment. It remains pending and must be made separately when that record is next updated. Do not imply that it has already been corrected.
+
+### Skills as interpretive environments — development extension
+
+The provisional development extension and its continuation plan are recorded in `audits/skills-as-interpretive-environments.md`.
+
+The record develops the implications of skills as structured interpretive environments; interfaces as relational and constraint surfaces; progressive, task-directed context acquisition; context-acquisition adequacy and sufficiency constraints; the risk of corpus-derived confidence causing premature stopping before a necessary resource is discovered; and the hypothesis of constraint-mediated interpretive stabilisation toward deterministic-enough bounded operational outcomes.
+
+The fresh-session Incus traversal is recorded as a positive but prompt-confounded, self-reported observation. The proposed design implications are not yet policy, instrument, topology, or skill requirements. No change has been made to `POLICY.md`, `SKILLS-TOPOLOGY.md`, or any existing skill. The next evidential step is a minimally directive replication; comparative context-use measurement and interface/construction guidance remain future work.
+
+Terminology caution: the context-acquisition adequacy constraint is distinct from the existing code-level `adequate` instrument. Do not conflate them or change that skill without a separate review.
