@@ -115,7 +115,7 @@ These questions remain open. They are not findings and must not be answered from
 | Target's declared organisation | Observed | Not an OE topology |
 | Target navigation and references | Partially reconstructed | Only explicitly declared relations so far |
 | Relationships beyond declared navigation | Not assessed | Open observation |
-| `bind-terrain` | Not attempted; precondition check currently blocked | Its expected specification is absent from the current `oe-skills` master tree; see next step |
+| `bind-terrain` | Absent and deferred | No specification exists in the current operational tree; its possible future role is to formalise a recurrent re-binding operation. Its absence does not block use of existing instruments. |
 | `tension` | Not attempted | Deferred; no assumption about its specification or preconditions |
 | OE topology construction | Not attempted | No topology has been constructed |
 | Binding | Not attempted | No binding has been performed |
@@ -123,30 +123,27 @@ These questions remain open. They are not findings and must not be answered from
 
 ## Next bounded step
 
-The intended next operation is the `bind-terrain` precondition check:
+The next operation is a bounded `constrain` observation against the pinned 22-file target:
 
-1. Read the authoritative `bind-terrain/SKILL.md`.
-2. Extract its stated preconditions, procedure, outputs, observation boundary, and verification checklist.
-3. Check each stated precondition against this 22-file target baseline.
-4. Record the result as applicable, inapplicable (naming the absent structural precondition), or indeterminate (naming the evidence gap).
-5. If the specification permits proceeding, perform only the bounded binding operation it defines and preserve its stated observation boundary.
+1. Read the authoritative `skills/constrain/SKILL.md` and preserve its own procedure and vocabulary.
+2. Check its stated use conditions against the target baseline. The skill has no separate preconditions section; its stated scope is identifying the constraint graph for a current task region and producing a directional signal for `traverse`.
+3. Enumerate only constraints grounded in the target documents. Preserve the distinction between explicit gates/dependencies and interpretive correspondences.
+4. For each candidate constraint, record its source, state, type, and whether an entropy estimate is actually supported. Do not invent a scale or force `entropy` or `gradient` to mean something they do not naturally mean in this target context.
+5. Assess whether the resulting constraint view is redundant with the target's own navigation or complementary to it by surfacing cross-cutting constraints or dependencies not made explicit there.
+6. Record applicability, inapplicability (naming the absent structural precondition), or indeterminacy (naming the evidence gap). Keep any unsupported required output indeterminate. Do not construct an OE topology or proceed to `traverse` or `diagram` in this bounded observation.
 
-**Repository-state qualification:** at `oe-skills` master head `5f3a168b17bd5a0164afaef3842c5cd9dc73a643`, the complete recursive repository tree contains no `skills/bind-terrain/SKILL.md` and no `skills/tension/SKILL.md`. `INITIAL-CONDITIONS.md` and `INGRESS.md` both describe these as part of a historical count of 28 and deliberately deferred from the current 26-instrument operational baseline. The current tree contains the 26 core skill directories, but not either deferred specification. Therefore the precondition check cannot yet be performed from the current tree. The next session must first locate the authoritative specification (for example, in repository history or its actual source location) and verify its provenance; it must not infer the specification from references to its name.
+The target baseline is complete; external application has not yet commenced. The `constrain` observation is the first external-application operation. `bind-terrain` is absent from the current operational tree and deferred; it is not a precondition for this observation. Its possible future role is to formalise a recurrent re-binding operation if repeated observations warrant it. No such recurrence has yet been established.
 
-If the specification cannot be located, record the instrument-specification absence as the blocker. Do not classify the target as inapplicable on that basis: the missing item is the instrument specification, not a demonstrated missing target precondition.
+The current `oe-skills` operational baseline contains 26 core instruments. `bind-terrain` and `tension` are absent from that tree and remain deferred; do not infer either specification from references to its name. Their absence is not evidence that the target is inapplicable to existing instruments.
 
-## First-use confound
+## `bind-terrain` status
 
-`bind-terrain` has never been exercised. If it is eventually used, its first result is simultaneously:
-- a test of the instrument specification and its operational adequacy; and
-- an external-application observation against this target.
-
-Record this confound alongside whichever result is obtained. Do not present first-use success as evidence that the instrument was already established or independently validated.
+`bind-terrain` has no current operational specification and has not been exercised as an instrument. Treat it as a possible future meta-instrument for formalising re-binding only if a recurrent operation is observed across targets. The first external-application observation is not a test of an already-defined `bind-terrain` instrument, and no instrument should be constructed from this single target result.
 
 ## What this record does not establish
 
 - No OE instrument has been applied to the target.
-- No `bind-terrain` precondition check or binding has been completed.
+- `bind-terrain` is absent and deferred; no binding operation has been performed.
 - No `tension` operation has been attempted.
 - No OE topology has been constructed for the target.
 - No relationship beyond the target's declared organisation has been established.
@@ -155,4 +152,4 @@ Record this confound alongside whichever result is obtained. Do not present firs
 
 ## Continuation entry
 
-Resume by reading this record, confirming the pinned target boundary, then locating and reading the authoritative `bind-terrain/SKILL.md` before making any applicability judgement. Preserve the first-use confound and the distinction between an absent instrument specification and an absent target precondition.
+Resume by reading this record and confirming the pinned target boundary. Read `skills/constrain/SKILL.md` on its own terms, then assess its stated scope and required outputs against the 22-file baseline. Keep entropy ranking and gradient intersection indeterminate unless the target evidence supports them. Explicitly assess redundancy versus complementarity with the target's own navigation. `bind-terrain` is absent and deferred, not a blocker. Do not construct an OE topology or proceed to another instrument.
