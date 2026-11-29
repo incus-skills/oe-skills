@@ -121,7 +121,7 @@ These questions remain open. They are not findings and must not be answered from
 | `tension` | Not attempted | Deferred; no assumption about its specification or preconditions |
 | OE topology construction | Not attempted | No topology has been constructed |
 | Binding | Not attempted | No binding has been performed |
-| `traverse` | Next bounded operation; not started | Preconditions and applicability must be assessed independently against the pinned 22-file target |
+| `traverse` | Pre-assessment complete; operation inapplicable within pinned target boundary | Required code-anchored position space is absent from the 22-file documentation subtree; traversal not attempted |
 | External application | Commenced | The first instrument operation, `constrain`, has been completed within the pinned target boundary |
 
 ## Completed `constrain` observation
