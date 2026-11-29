@@ -80,3 +80,43 @@ The trial must not be interpreted as requiring:
 - a failure result merely because evidence is absent. If intended use, ground truth, or the relevant test boundary cannot be established, record **Uncertain** and state why.
 
 A demonstrated inability to reconstruct something material to the output's intended use may establish a Rule 4 failure and support a **Fluid** classification. An incomplete trial or an evidential gap remains **Uncertain**. Applying this method does not itself revise a prior audit result; each existing finding must be re-evaluated against the trial before its classification changes.
+
+
+### Position tests (Rules 3 and 10)
+
+These provisions test different objects along distinct positional axes. They operate within the same position space, but do not use the position terms interchangeably.
+
+- **Rule 3 — instrument output sensitivity:** Given a changed *input position*, does the instrument's output change? The explicit exceptions are `anchor` and `calibrate`. Apply this test to each invocation of an instrument.
+- **Rule 10 — convergence projection invariance:** Given a proposed convergence, is the *projection* invariant under a changed *observer position*? Apply this test when a convergence mark is proposed.
+
+**Anti-interpretation:** Do not test Rule 3 by checking convergence invariance. Do not test Rule 10 by checking instrument output sensitivity. They test different objects on different axes. A Rule 3 result does not establish a Rule 10 result, or vice versa.
+
+For Rule 3, identify the changed input position and the resulting output distinction (or explain why the evidence is insufficient). For Rule 10, identify the proposed projection, the observer-position change, and whether the projection remains invariant. Respect the Rule 3 exceptions; they are not exceptions to Rule 10.
+
+### Bounded internal-completion reassessment
+
+The internal-completion pass is restricted to this complete, closed set of existing Uncertain findings:
+
+1. `reconstruct` — Rule 4.
+2. `constrain` — Rule 4.
+3. `traverse` — Rules 3 and 10.
+4. `diagram` — Rules 3 and 10.
+5. `constrain` — Rules 3 and 10.
+
+No other findings are in scope. Do not re-audit findings already classified Pass or Fluid, and do not expand the set because an adjacent question appears interesting. The pass is complete when each of these five reassessment units has a recorded outcome (changed or unchanged) with its evidence and reason.
+
+If a reconstruction trial or position test surfaces something that appears to be a new finding, record it as an observation, clearly separate from the five reassessments. Do not investigate, classify, revise, or otherwise act on it within this pass.
+
+For each reassessment, record:
+- the prior classification and provision;
+- the method actually applied and its input boundary;
+- what became visible and the supporting evidence;
+- the resulting classification, including an unchanged result;
+- why the classification changed or remained unchanged;
+- any action warranted, as a separate decision from the observation.
+
+An unchanged **Uncertain** result may mean the method correctly established that evidence remains insufficient. A change to **Pass** may mean an evidential gap was resolved. A change to **Fluid** requires a demonstrated policy violation or qualifying structural instability. The direction of a classification transition does not determine its consequence; the reason and evidence do.
+
+The Rule 4 trial requires a reconstruction attempt against the persisted output and its declared dependencies, with conversation history and unstated context withheld. Do not claim that the trial has been completed merely by reading or reasoning about the artifact in the present review context. If a genuinely bounded reconstruction attempt cannot be conducted, record the limitation and retain **Uncertain**.
+
+---
