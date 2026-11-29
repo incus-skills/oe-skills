@@ -119,6 +119,10 @@ External application may begin only when both conditions are true:
 
 This is a conjunction: internal completion, the Rosetta stone, and ε calibration must all be established. Neither prerequisite alone is sufficient.
 
+**Current gate state:** Internal completion — met. Rosetta stone (index) — met. ε calibration — met for bounded structural assessment within the declared observation scope; other movements remain uncalibrated. The first calibration recorded five independent participation events against ε = 3, with no non-participation or indeterminate episodes identified within that scope.
+
+**External application: cleared, not commenced or required.** Clearing the gate establishes permission to enter another terrain when an operational need arises; it does not create an obligation to do so.
+
 The Calendar dimension remains a separate topology-completion question. The `extend-skills` dissolution specification remains deferred until an operational need arises. Neither is folded into this external-application entry gate.
 
 ### Internal-completion pass — recorded
