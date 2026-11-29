@@ -2,7 +2,7 @@
 
 ## Purpose and status
 
-This record preserves the independent baseline and bounded observation for the second external-application target. It does not revise the Stage 1 record and does not yet compare the two targets.
+This record preserves the independent baseline and bounded observation for the second external-application target. It does not revise the Stage 1 record; the comparison of the two closed observations is recorded separately in audits/external-application-comparison.md.
 
 **Current state:** Stage 2 observation is closed for the pinned 26-file API-interface/module-contract boundary. The bounded constrain observation is complete and recorded in audits/stage2-constraint.mmd. Reading the current traverse and diagram specifications resolves the API-position question: both require code-anchored positions/guards, so API endpoint declarations and operation states are not qualifying substitutes. Their application to the API surface is inapplicable under the current specifications; neither operation was attempted. The four Async declaration groups are recorded as open development items in the stated work-in-progress target, not as defects requiring external adjudication. The graph has a dual role as OE observation record and development aid. No OE topology or binding has been produced. The target repository has not been modified.
 
