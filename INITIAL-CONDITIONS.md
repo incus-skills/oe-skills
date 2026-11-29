@@ -120,3 +120,19 @@ This is a conjunction: internal completion, the Rosetta stone, and ε calibratio
 
 The Calendar dimension remains a separate topology-completion question. The `extend-skills` dissolution specification remains deferred until an operational need arises. Neither is folded into this external-application entry gate.
 
+### Internal-completion pass — recorded
+
+The bounded reassessment is recorded in `audits/internal-completion-reassessment.md`. All five reassessment units were examined under the revised auditor method; the pass is complete as a bounded assessment, not as a claim that every evidential question was resolved.
+
+- `reconstruct` — Rule 4: **Uncertain**, unchanged. The concrete persisted diagram output/evidence node and ground truth needed for a bounded reconstruction trial were not available.
+- `constrain` — Rule 4: **Uncertain**, unchanged. The task-specific `constraint.mmd` output and ground truth needed for the trial were not available.
+- `traverse` — Rules 3/10: **Uncertain**, unchanged on both tests. No controlled input-position/output comparison or observer-position/projection-invariance comparison was available.
+- `diagram` — Rules 3/10: **Uncertain**, unchanged on both tests. No controlled input-position/output comparison was available; the convergence-projection role and observer-position comparison were not established.
+- `constrain` — Rule 3: **Uncertain**, unchanged. No controlled input-position/output comparison was available. Rule 10: **Not applicable** to the specified operation, which ranks constraints but does not propose or assign a convergence mark; “closest to convergence” is not a convergence proposal.
+
+The Rule 4 trials were not represented as successfully executed: the method requires the actual persisted output, declared dependencies, and a ground-truth comparison, with conversation history and unstated context withheld. The required project outputs were absent from the supplied collection artifacts. The position tests likewise require controlled observations not present in the skill specifications or prior reports.
+
+No new findings were investigated or classified, no prior Pass or Fluid findings were re-audited, and no skill, policy, or topology revision was made. Newly noticed matters, if any, remain outside this pass.
+
+**Stopping condition met:** each of the five in-scope reassessment units has a recorded outcome and reason. Internal completion is complete as a bounded reassessment; the remaining Uncertain classifications are preserved rather than forced to resolution.
+
