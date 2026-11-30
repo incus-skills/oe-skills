@@ -436,3 +436,21 @@ The three epistemic states and the adequacy decomposition are proposed analytica
 6. Examine the MFHIS correspondence as a structural hypothesis without importing MFHIS terminology or sequence as mandatory OE procedure.
 7. Keep the context-acquisition adequacy constraint distinct from the existing code-level `adequate` instrument.
 8. Do not amend policy, topology, instrument specifications, or skill-construction requirements on the basis of this correspondence alone.
+
+
+
+## 13. Collection orientation — interpretive environment and agent-directed traversal
+
+The current collection-level orientation is now stated in [`ORIENTATION.md`](../ORIENTATION.md).
+
+Its central position is:
+
+> Make the interpretive environment legible; preserve the agent's capacity to interpret and navigate it.
+
+This consolidates the preceding development into an orientation for collection design and use. It distinguishes environment design from trajectory control; describes calibrated entrypoint information and task-relative sufficiency deficits as a possible bias toward agent-directed continuation; treats relationships and Mermaid diagrams as interfaces that expose structure without automatically prescribing traversal; and separates resource contact, interpretation, and task-grounded adequacy.
+
+The orientation is not a new policy provision, instrument contract, topology change, or mandatory skill-construction rule. Existing normative requirements and justified operational sequences remain authoritative within their scope. The distinction is against unnecessary prescription of an agent's interpretive trajectory, not against explicit constraints that are genuinely part of an operation or task.
+
+This is a consolidation of the provisional analysis in this record, not an upgrade in evidential status. The reported Incus traversal remains self-reported and prompt-confounded. The sufficiency-deficit mechanism and the effects of interpretable structural representations remain hypotheses for further observation. No general causal claim about improved reasoning or adequacy is established.
+
+The orientation should be evaluated by examining whether agents can discover and use task-relevant relationships, identify and resolve genuine information deficits, and make defensible adequacy decisions—not by requiring a fixed route or treating traversal of a prescribed list as proof of understanding. Traversal, stopping rationale, and interpretation remain separate audit concerns.
