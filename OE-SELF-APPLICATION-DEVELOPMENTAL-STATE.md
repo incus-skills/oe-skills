@@ -135,7 +135,7 @@ The initial commit ffda085 (2026-11-27 13:13:25 UTC) provisioned:
 - diagrams/traversal.mmd and diagrams/constraint.mmd;
 - the skills directory;
 - the nested oe-skills/INGRESS.md;
-- the map-entropy worked-example reference in the commit message.
+- a commit-message claim that skills/map-entropy/_docs.md was included as a worked example; the initial tree itself does not contain the map-entropy directory or SKILL.md.
 
 The initial topology was a conditional graph with entry paths, gates, convergence cycles, drift detection, session re-entry, calibration, and skill evolution. It was not intended to be a mandatory linear pipeline. The initial topology already assigned extend-skills the topology-update function.
 
